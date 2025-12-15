@@ -1,0 +1,5545 @@
+[
+    {
+        "name": "Egg Fried Noodles (Light Oil)",
+        "dietType": "nonveg",
+        "calories": 480,
+        "protein_g": 22,
+        "carbs_g": 62,
+        "fat_g": 16,
+        "mealWeight_g": 360,
+        "mealType": "lunch",
+        "region": "south",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 20,
+        "tags": [
+            "medium-calorie"
+        ],
+        "allergens": [
+            "egg",
+            "gluten"
+        ],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "noodles",
+            "eggs",
+            "vegetables",
+            "soy sauce"
+        ],
+        "estimatedCost": 55,
+        "provenance": {
+            "source": "manual",
+            "confidence": 0.89,
+            "createdAt": "2025-12-13T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-13T10:32:29.491Z",
+        "updatedAt": "2025-12-13T10:32:29.491Z"
+    },
+    {
+        "name": "Chickpea Masala + Jeera Rice",
+        "dietType": "vegetarian",
+        "calories": 450,
+        "protein_g": 18,
+        "carbs_g": 68,
+        "fat_g": 14,
+        "mealWeight_g": 380,
+        "mealType": "lunch",
+        "region": "north",
+        "difficultyLevel": "medium",
+        "cookingTimeMin": 35,
+        "tags": [
+            "medium-calorie",
+            "veg"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "chickpeas",
+            "onion",
+            "tomato",
+            "spices",
+            "rice"
+        ],
+        "estimatedCost": 50,
+        "provenance": {
+            "source": "manual",
+            "confidence": 0.91,
+            "createdAt": "2025-12-13T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-13T10:32:29.491Z",
+        "updatedAt": "2025-12-13T10:32:29.491Z"
+    },
+    {
+        "name": "Fish Fry (Shallow) + Vegetable Stir Fry",
+        "dietType": "fish",
+        "calories": 500,
+        "protein_g": 36,
+        "carbs_g": 28,
+        "fat_g": 22,
+        "mealWeight_g": 340,
+        "mealType": "dinner",
+        "region": "south",
+        "difficultyLevel": "medium",
+        "cookingTimeMin": 25,
+        "tags": [
+            "medium-calorie"
+        ],
+        "allergens": [
+            "fish"
+        ],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "fish fillet",
+            "capsicum",
+            "beans",
+            "pepper",
+            "oil"
+        ],
+        "estimatedCost": 95,
+        "provenance": {
+            "source": "manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-13T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-13T10:32:29.490Z",
+        "updatedAt": "2025-12-13T10:32:29.490Z"
+    },
+    {
+        "name": "Paneer Bhurji + 2 Phulka",
+        "dietType": "vegetarian",
+        "calories": 430,
+        "protein_g": 24,
+        "carbs_g": 38,
+        "fat_g": 18,
+        "mealWeight_g": 330,
+        "mealType": "dinner",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 25,
+        "tags": [
+            "medium-calorie",
+            "veg"
+        ],
+        "allergens": [
+            "dairy",
+            "gluten"
+        ],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "paneer",
+            "onion",
+            "tomato",
+            "spices",
+            "phulka"
+        ],
+        "estimatedCost": 70,
+        "provenance": {
+            "source": "manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-13T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-13T10:32:29.490Z",
+        "updatedAt": "2025-12-13T10:32:29.490Z"
+    },
+    {
+        "name": "Veg Pulao + Cucumber Raita",
+        "dietType": "vegetarian",
+        "calories": 470,
+        "protein_g": 12,
+        "carbs_g": 72,
+        "fat_g": 14,
+        "mealWeight_g": 380,
+        "mealType": "lunch",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 30,
+        "tags": [
+            "medium-calorie",
+            "veg"
+        ],
+        "allergens": [
+            "dairy"
+        ],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "basmati rice",
+            "mixed vegetables",
+            "ghee",
+            "yogurt"
+        ],
+        "estimatedCost": 60,
+        "provenance": {
+            "source": "manual",
+            "confidence": 0.92,
+            "createdAt": "2025-12-13T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-13T10:32:29.490Z",
+        "updatedAt": "2025-12-13T10:32:29.490Z"
+    },
+    {
+        "name": "Chicken Fried Rice (Home Style)",
+        "dietType": "nonveg",
+        "calories": 520,
+        "protein_g": 32,
+        "carbs_g": 64,
+        "fat_g": 16,
+        "mealWeight_g": 400,
+        "mealType": "lunch",
+        "region": "south",
+        "difficultyLevel": "medium",
+        "cookingTimeMin": 30,
+        "tags": [
+            "medium-calorie"
+        ],
+        "allergens": [
+            "soy"
+        ],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "rice",
+            "chicken",
+            "vegetables",
+            "soy sauce",
+            "oil"
+        ],
+        "estimatedCost": 90,
+        "provenance": {
+            "source": "manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-13T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-13T10:32:29.490Z",
+        "updatedAt": "2025-12-13T10:32:29.490Z"
+    },
+    {
+        "name": "Veg Kadai + Steamed Rice",
+        "dietType": "vegetarian",
+        "calories": 510,
+        "protein_g": 16,
+        "carbs_g": 66,
+        "fat_g": 18,
+        "mealWeight_g": 390,
+        "mealType": "dinner",
+        "region": "north",
+        "difficultyLevel": "medium",
+        "cookingTimeMin": 35,
+        "tags": [
+            "medium-calorie",
+            "veg"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "capsicum",
+            "paneer substitute",
+            "onion",
+            "tomato",
+            "rice"
+        ],
+        "estimatedCost": 65,
+        "provenance": {
+            "source": "manual",
+            "confidence": 0.88,
+            "createdAt": "2025-12-13T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-13T10:32:29.490Z",
+        "updatedAt": "2025-12-13T10:32:29.490Z"
+    },
+    {
+        "name": "Grilled Chicken Sandwich (Whole Wheat)",
+        "dietType": "nonveg",
+        "calories": 460,
+        "protein_g": 34,
+        "carbs_g": 42,
+        "fat_g": 16,
+        "mealWeight_g": 320,
+        "mealType": "lunch",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 20,
+        "tags": [
+            "medium-calorie",
+            "balanced"
+        ],
+        "allergens": [
+            "gluten"
+        ],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "grilled chicken",
+            "whole wheat bread",
+            "lettuce",
+            "tomato",
+            "light mayo"
+        ],
+        "estimatedCost": 85,
+        "provenance": {
+            "source": "manual",
+            "confidence": 0.91,
+            "createdAt": "2025-12-13T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-13T10:32:29.489Z",
+        "updatedAt": "2025-12-13T10:32:29.489Z"
+    },
+    {
+        "name": "Fish Curry (Light Coconut) + Rice",
+        "dietType": "fish",
+        "calories": 510,
+        "protein_g": 34,
+        "carbs_g": 48,
+        "fat_g": 20,
+        "mealWeight_g": 380,
+        "mealType": "lunch",
+        "region": "south",
+        "difficultyLevel": "medium",
+        "cookingTimeMin": 30,
+        "tags": [
+            "medium-calorie"
+        ],
+        "allergens": [
+            "fish"
+        ],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "fish",
+            "coconut milk",
+            "tamarind",
+            "spices",
+            "rice"
+        ],
+        "estimatedCost": 95,
+        "provenance": {
+            "source": "manual",
+            "confidence": 0.91,
+            "createdAt": "2025-12-13T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-13T10:32:02.450Z",
+        "updatedAt": "2025-12-13T10:32:02.450Z"
+    },
+    {
+        "name": "Chicken Keema + Phulka",
+        "dietType": "nonveg",
+        "calories": 450,
+        "protein_g": 35,
+        "carbs_g": 34,
+        "fat_g": 16,
+        "mealWeight_g": 340,
+        "mealType": "dinner",
+        "region": "north",
+        "difficultyLevel": "medium",
+        "cookingTimeMin": 35,
+        "tags": [
+            "medium-calorie",
+            "high-protein"
+        ],
+        "allergens": [
+            "gluten"
+        ],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "minced chicken",
+            "onion",
+            "spices",
+            "phulka"
+        ],
+        "estimatedCost": 80,
+        "provenance": {
+            "source": "manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-13T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-13T10:32:02.450Z",
+        "updatedAt": "2025-12-13T10:32:02.450Z"
+    },
+    {
+        "name": "Andhra Pepper Chicken (Dry)",
+        "dietType": "nonveg",
+        "calories": 430,
+        "protein_g": 40,
+        "carbs_g": 8,
+        "fat_g": 20,
+        "mealWeight_g": 260,
+        "mealType": "dinner",
+        "region": "south",
+        "difficultyLevel": "medium",
+        "cookingTimeMin": 30,
+        "tags": [
+            "medium-calorie",
+            "spicy"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "chicken",
+            "black pepper",
+            "curry leaves",
+            "onion"
+        ],
+        "estimatedCost": 85,
+        "provenance": {
+            "source": "regional+manual",
+            "confidence": 0.92,
+            "createdAt": "2025-12-13T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-13T10:32:02.450Z",
+        "updatedAt": "2025-12-13T10:32:02.450Z"
+    },
+    {
+        "name": "Prawn Masala + Rice (Moderate Portion)",
+        "dietType": "fish",
+        "calories": 520,
+        "protein_g": 36,
+        "carbs_g": 46,
+        "fat_g": 22,
+        "mealWeight_g": 370,
+        "mealType": "lunch",
+        "region": "south",
+        "difficultyLevel": "medium",
+        "cookingTimeMin": 28,
+        "tags": [
+            "medium-calorie"
+        ],
+        "allergens": [
+            "shellfish"
+        ],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "prawns",
+            "onion",
+            "tomato",
+            "spices",
+            "rice"
+        ],
+        "estimatedCost": 110,
+        "provenance": {
+            "source": "manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-13T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-13T10:32:02.450Z",
+        "updatedAt": "2025-12-13T10:32:02.450Z"
+    },
+    {
+        "name": "Chicken Tikka (Air-Fried)",
+        "dietType": "nonveg",
+        "calories": 420,
+        "protein_g": 38,
+        "carbs_g": 10,
+        "fat_g": 18,
+        "mealWeight_g": 260,
+        "mealType": "dinner",
+        "region": "north",
+        "difficultyLevel": "medium",
+        "cookingTimeMin": 25,
+        "tags": [
+            "medium-calorie",
+            "high-protein"
+        ],
+        "allergens": [
+            "dairy"
+        ],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "chicken",
+            "yogurt",
+            "ginger garlic paste",
+            "spices"
+        ],
+        "estimatedCost": 85,
+        "provenance": {
+            "source": "manual",
+            "confidence": 0.92,
+            "createdAt": "2025-12-13T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-13T10:32:02.449Z",
+        "updatedAt": "2025-12-13T10:32:02.449Z"
+    },
+    {
+        "name": "Chicken Curry + Steamed Rice (Small Portion)",
+        "dietType": "nonveg",
+        "calories": 480,
+        "protein_g": 32,
+        "carbs_g": 45,
+        "fat_g": 18,
+        "mealWeight_g": 360,
+        "mealType": "lunch",
+        "region": "north",
+        "difficultyLevel": "medium",
+        "cookingTimeMin": 35,
+        "tags": [
+            "medium-calorie",
+            "balanced"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "chicken",
+            "onion",
+            "tomato",
+            "spices",
+            "rice"
+        ],
+        "estimatedCost": 90,
+        "provenance": {
+            "source": "manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-13T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-13T10:32:02.449Z",
+        "updatedAt": "2025-12-13T10:32:02.449Z"
+    },
+    {
+        "name": "Egg Curry + Plain Chapati",
+        "dietType": "nonveg",
+        "calories": 390,
+        "protein_g": 22,
+        "carbs_g": 36,
+        "fat_g": 16,
+        "mealWeight_g": 300,
+        "mealType": "dinner",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 25,
+        "tags": [
+            "medium-calorie"
+        ],
+        "allergens": [
+            "egg",
+            "gluten"
+        ],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "eggs",
+            "onion",
+            "tomato",
+            "chapati"
+        ],
+        "estimatedCost": 55,
+        "provenance": {
+            "source": "manual",
+            "confidence": 0.89,
+            "createdAt": "2025-12-13T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-13T10:32:02.449Z",
+        "updatedAt": "2025-12-13T10:32:02.449Z"
+    },
+    {
+        "name": "Clear Chicken Rasam Soup",
+        "dietType": "nonveg",
+        "calories": 180,
+        "protein_g": 20,
+        "carbs_g": 6,
+        "fat_g": 3,
+        "mealWeight_g": 280,
+        "mealType": "dinner",
+        "region": "south",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 20,
+        "tags": [
+            "low-calorie",
+            "light"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "fast"
+        ],
+        "ingredientsListFlat": [
+            "chicken stock",
+            "tomato",
+            "pepper",
+            "garlic",
+            "rasam spices"
+        ],
+        "estimatedCost": 40,
+        "provenance": {
+            "source": "manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-13T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-13T10:31:31.221Z",
+        "updatedAt": "2025-12-13T10:31:31.221Z"
+    },
+    {
+        "name": "Egg White Bhurji (Dry)",
+        "dietType": "nonveg",
+        "calories": 190,
+        "protein_g": 26,
+        "carbs_g": 5,
+        "fat_g": 3,
+        "mealWeight_g": 180,
+        "mealType": "breakfast",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 10,
+        "tags": [
+            "low-calorie",
+            "high-protein",
+            "low-carb"
+        ],
+        "allergens": [
+            "egg"
+        ],
+        "suitableForGoals": [
+            "fast"
+        ],
+        "ingredientsListFlat": [
+            "egg whites",
+            "onion",
+            "tomato",
+            "pepper"
+        ],
+        "estimatedCost": 30,
+        "provenance": {
+            "source": "manual",
+            "confidence": 0.93,
+            "createdAt": "2025-12-13T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-13T10:31:31.221Z",
+        "updatedAt": "2025-12-13T10:31:31.221Z"
+    },
+    {
+        "name": "Grilled Fish (Plain) + Lemon",
+        "dietType": "fish",
+        "calories": 240,
+        "protein_g": 32,
+        "carbs_g": 2,
+        "fat_g": 6,
+        "mealWeight_g": 200,
+        "mealType": "lunch",
+        "region": "south",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 15,
+        "tags": [
+            "low-calorie",
+            "high-protein",
+            "low-oil"
+        ],
+        "allergens": [
+            "fish"
+        ],
+        "suitableForGoals": [
+            "fast"
+        ],
+        "ingredientsListFlat": [
+            "fish fillet",
+            "lemon",
+            "pepper",
+            "salt"
+        ],
+        "estimatedCost": 70,
+        "provenance": {
+            "source": "manual",
+            "confidence": 0.94,
+            "createdAt": "2025-12-13T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-13T10:31:31.221Z",
+        "updatedAt": "2025-12-13T10:31:31.221Z"
+    },
+    {
+        "name": "Chicken Lettuce Wraps",
+        "dietType": "nonveg",
+        "calories": 260,
+        "protein_g": 30,
+        "carbs_g": 8,
+        "fat_g": 6,
+        "mealWeight_g": 220,
+        "mealType": "lunch",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 18,
+        "tags": [
+            "low-calorie",
+            "low-carb"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "fast"
+        ],
+        "ingredientsListFlat": [
+            "minced chicken",
+            "lettuce",
+            "garlic",
+            "pepper"
+        ],
+        "estimatedCost": 60,
+        "provenance": {
+            "source": "manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-13T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-13T10:31:31.221Z",
+        "updatedAt": "2025-12-13T10:31:31.221Z"
+    },
+    {
+        "name": "Prawn Clear Soup",
+        "dietType": "fish",
+        "calories": 210,
+        "protein_g": 26,
+        "carbs_g": 6,
+        "fat_g": 4,
+        "mealWeight_g": 260,
+        "mealType": "dinner",
+        "region": "south",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 15,
+        "tags": [
+            "low-calorie",
+            "high-protein"
+        ],
+        "allergens": [
+            "shellfish"
+        ],
+        "suitableForGoals": [
+            "fast"
+        ],
+        "ingredientsListFlat": [
+            "prawns",
+            "ginger",
+            "garlic",
+            "pepper",
+            "vegetable broth"
+        ],
+        "estimatedCost": 85,
+        "provenance": {
+            "source": "manual",
+            "confidence": 0.91,
+            "createdAt": "2025-12-13T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-13T10:31:31.221Z",
+        "updatedAt": "2025-12-13T10:31:31.221Z"
+    },
+    {
+        "name": "Boiled Eggs + Cucumber Salad",
+        "dietType": "nonveg",
+        "calories": 270,
+        "protein_g": 22,
+        "carbs_g": 6,
+        "fat_g": 12,
+        "mealWeight_g": 220,
+        "mealType": "breakfast",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 8,
+        "tags": [
+            "low-calorie",
+            "simple"
+        ],
+        "allergens": [
+            "egg"
+        ],
+        "suitableForGoals": [
+            "fast"
+        ],
+        "ingredientsListFlat": [
+            "boiled eggs",
+            "cucumber",
+            "lemon",
+            "pepper"
+        ],
+        "estimatedCost": 35,
+        "provenance": {
+            "source": "manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-13T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-13T10:31:31.221Z",
+        "updatedAt": "2025-12-13T10:31:31.221Z"
+    },
+    {
+        "name": "Steamed Chicken & Vegetable Bowl",
+        "dietType": "nonveg",
+        "calories": 220,
+        "protein_g": 28,
+        "carbs_g": 10,
+        "fat_g": 4,
+        "mealWeight_g": 260,
+        "mealType": "dinner",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 15,
+        "tags": [
+            "low-calorie",
+            "high-protein",
+            "low-oil"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "fast"
+        ],
+        "ingredientsListFlat": [
+            "chicken breast",
+            "broccoli",
+            "carrot",
+            "pepper",
+            "salt"
+        ],
+        "estimatedCost": 55,
+        "provenance": {
+            "source": "manual",
+            "confidence": 0.92,
+            "createdAt": "2025-12-13T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-13T10:31:31.220Z",
+        "updatedAt": "2025-12-13T10:31:31.220Z"
+    },
+    {
+        "name": "Lucknowi Mutton Korma + Sheermal",
+        "dietType": "nonveg",
+        "calories": 760,
+        "protein_g": 38,
+        "carbs_g": 62,
+        "fat_g": 38,
+        "mealWeight_g": 420,
+        "mealType": "lunch",
+        "region": "north",
+        "difficultyLevel": "hard",
+        "cookingTimeMin": 65,
+        "tags": [
+            "nonveg",
+            "high-calorie",
+            "royal"
+        ],
+        "allergens": [
+            "gluten",
+            "dairy"
+        ],
+        "suitableForGoals": [
+            "bulking"
+        ],
+        "ingredientsListFlat": [
+            "mutton",
+            "cashew paste",
+            "ghee",
+            "sheermal",
+            "whole spices"
+        ],
+        "estimatedCost": 190,
+        "provenance": {
+            "source": "regional+manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-13T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-13T10:31:08.165Z",
+        "updatedAt": "2025-12-13T10:31:08.165Z"
+    },
+    {
+        "name": "Chicken Changezi + Butter Roti",
+        "dietType": "nonveg",
+        "calories": 690,
+        "protein_g": 36,
+        "carbs_g": 54,
+        "fat_g": 34,
+        "mealWeight_g": 390,
+        "mealType": "dinner",
+        "region": "north",
+        "difficultyLevel": "medium",
+        "cookingTimeMin": 45,
+        "tags": [
+            "nonveg",
+            "high-calorie"
+        ],
+        "allergens": [
+            "gluten",
+            "dairy"
+        ],
+        "suitableForGoals": [
+            "bulking"
+        ],
+        "ingredientsListFlat": [
+            "chicken",
+            "butter",
+            "cream",
+            "tomato gravy",
+            "roti"
+        ],
+        "estimatedCost": 130,
+        "provenance": {
+            "source": "manual",
+            "confidence": 0.88,
+            "createdAt": "2025-12-13T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-13T10:31:08.165Z",
+        "updatedAt": "2025-12-13T10:31:08.165Z"
+    },
+    {
+        "name": "Donne Chicken Biryani",
+        "dietType": "nonveg",
+        "calories": 820,
+        "protein_g": 44,
+        "carbs_g": 88,
+        "fat_g": 32,
+        "mealWeight_g": 480,
+        "mealType": "lunch",
+        "region": "south",
+        "difficultyLevel": "hard",
+        "cookingTimeMin": 55,
+        "tags": [
+            "nonveg",
+            "high-calorie"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "bulking"
+        ],
+        "ingredientsListFlat": [
+            "jeeraga samba rice",
+            "chicken",
+            "ghee",
+            "whole spices",
+            "mint"
+        ],
+        "estimatedCost": 140,
+        "provenance": {
+            "source": "regional+manual",
+            "confidence": 0.92,
+            "createdAt": "2025-12-13T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-13T10:31:08.165Z",
+        "updatedAt": "2025-12-13T10:31:08.165Z"
+    },
+    {
+        "name": "Andhra Gongura Mutton + Rice",
+        "dietType": "nonveg",
+        "calories": 770,
+        "protein_g": 40,
+        "carbs_g": 52,
+        "fat_g": 42,
+        "mealWeight_g": 430,
+        "mealType": "dinner",
+        "region": "south",
+        "difficultyLevel": "hard",
+        "cookingTimeMin": 60,
+        "tags": [
+            "nonveg",
+            "high-calorie",
+            "spicy"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "bulking"
+        ],
+        "ingredientsListFlat": [
+            "mutton",
+            "gongura leaves",
+            "red chili",
+            "garlic",
+            "rice"
+        ],
+        "estimatedCost": 180,
+        "provenance": {
+            "source": "regional+manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-13T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-13T10:31:08.165Z",
+        "updatedAt": "2025-12-13T10:31:08.165Z"
+    },
+    {
+        "name": "Chicken Shawarma Rice Bowl (Indian Style)",
+        "dietType": "nonveg",
+        "calories": 720,
+        "protein_g": 42,
+        "carbs_g": 64,
+        "fat_g": 30,
+        "mealWeight_g": 410,
+        "mealType": "lunch",
+        "region": "north",
+        "difficultyLevel": "medium",
+        "cookingTimeMin": 35,
+        "tags": [
+            "nonveg",
+            "high-calorie",
+            "fusion"
+        ],
+        "allergens": [
+            "dairy"
+        ],
+        "suitableForGoals": [
+            "bulking"
+        ],
+        "ingredientsListFlat": [
+            "chicken",
+            "butter rice",
+            "garlic sauce",
+            "spices"
+        ],
+        "estimatedCost": 110,
+        "provenance": {
+            "source": "manual",
+            "confidence": 0.87,
+            "createdAt": "2025-12-13T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-13T10:31:08.165Z",
+        "updatedAt": "2025-12-13T10:31:08.165Z"
+    },
+    {
+        "name": "Tamil Nadu Country Chicken Curry + Rice",
+        "dietType": "nonveg",
+        "calories": 740,
+        "protein_g": 48,
+        "carbs_g": 50,
+        "fat_g": 36,
+        "mealWeight_g": 420,
+        "mealType": "dinner",
+        "region": "south",
+        "difficultyLevel": "hard",
+        "cookingTimeMin": 65,
+        "tags": [
+            "nonveg",
+            "high-calorie"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "bulking"
+        ],
+        "ingredientsListFlat": [
+            "country chicken",
+            "coconut paste",
+            "pepper",
+            "onion",
+            "rice"
+        ],
+        "estimatedCost": 160,
+        "provenance": {
+            "source": "regional+manual",
+            "confidence": 0.91,
+            "createdAt": "2025-12-13T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-13T10:31:08.165Z",
+        "updatedAt": "2025-12-13T10:31:08.165Z"
+    },
+    {
+        "name": "Egg Curry + Butter Paratha",
+        "dietType": "nonveg",
+        "calories": 680,
+        "protein_g": 28,
+        "carbs_g": 58,
+        "fat_g": 36,
+        "mealWeight_g": 360,
+        "mealType": "dinner",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 30,
+        "tags": [
+            "nonveg",
+            "high-calorie"
+        ],
+        "allergens": [
+            "egg",
+            "gluten",
+            "dairy"
+        ],
+        "suitableForGoals": [
+            "bulking"
+        ],
+        "ingredientsListFlat": [
+            "eggs",
+            "butter",
+            "paratha",
+            "tomato gravy"
+        ],
+        "estimatedCost": 90,
+        "provenance": {
+            "source": "manual",
+            "confidence": 0.86,
+            "createdAt": "2025-12-13T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-13T10:31:08.165Z",
+        "updatedAt": "2025-12-13T10:31:08.165Z"
+    },
+    {
+        "name": "Butter Chicken + Naan",
+        "dietType": "nonveg",
+        "calories": 650,
+        "protein_g": 32,
+        "carbs_g": 55,
+        "fat_g": 35,
+        "mealWeight_g": 380,
+        "mealType": "lunch",
+        "region": "north",
+        "difficultyLevel": "medium",
+        "cookingTimeMin": 40,
+        "tags": [
+            "nonveg",
+            "high-calorie"
+        ],
+        "allergens": [
+            "dairy",
+            "gluten"
+        ],
+        "suitableForGoals": [
+            "bulking"
+        ],
+        "ingredientsListFlat": [
+            "chicken",
+            "butter",
+            "cream",
+            "tomato puree",
+            "naan",
+            "spices"
+        ],
+        "estimatedCost": 140,
+        "provenance": {
+            "source": "manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-13T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-13T10:30:37.023Z",
+        "updatedAt": "2025-12-13T10:30:37.023Z"
+    },
+    {
+        "name": "Mutton Rogan Josh + Rice",
+        "dietType": "nonveg",
+        "calories": 720,
+        "protein_g": 40,
+        "carbs_g": 48,
+        "fat_g": 42,
+        "mealWeight_g": 420,
+        "mealType": "dinner",
+        "region": "north",
+        "difficultyLevel": "hard",
+        "cookingTimeMin": 60,
+        "tags": [
+            "nonveg",
+            "high-calorie"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "bulking"
+        ],
+        "ingredientsListFlat": [
+            "mutton",
+            "yogurt",
+            "onion",
+            "garam masala",
+            "rice"
+        ],
+        "estimatedCost": 180,
+        "provenance": {
+            "source": "manual",
+            "confidence": 0.88,
+            "createdAt": "2025-12-13T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-13T10:30:37.023Z",
+        "updatedAt": "2025-12-13T10:30:37.023Z"
+    },
+    {
+        "name": "Chicken Biryani (Hyderabadi)",
+        "dietType": "nonveg",
+        "calories": 780,
+        "protein_g": 42,
+        "carbs_g": 85,
+        "fat_g": 30,
+        "mealWeight_g": 450,
+        "mealType": "lunch",
+        "region": "south",
+        "difficultyLevel": "hard",
+        "cookingTimeMin": 55,
+        "tags": [
+            "nonveg",
+            "high-calorie"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "bulking"
+        ],
+        "ingredientsListFlat": [
+            "basmati rice",
+            "chicken",
+            "ghee",
+            "fried onions",
+            "whole spices"
+        ],
+        "estimatedCost": 120,
+        "provenance": {
+            "source": "manual",
+            "confidence": 0.92,
+            "createdAt": "2025-12-13T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-13T10:30:37.023Z",
+        "updatedAt": "2025-12-13T10:30:37.023Z"
+    },
+    {
+        "name": "Chettinad Mutton Curry + Rice",
+        "dietType": "nonveg",
+        "calories": 740,
+        "protein_g": 38,
+        "carbs_g": 50,
+        "fat_g": 40,
+        "mealWeight_g": 420,
+        "mealType": "dinner",
+        "region": "south",
+        "difficultyLevel": "hard",
+        "cookingTimeMin": 65,
+        "tags": [
+            "nonveg",
+            "high-calorie"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "bulking"
+        ],
+        "ingredientsListFlat": [
+            "mutton",
+            "chettinad spices",
+            "coconut",
+            "onion",
+            "rice"
+        ],
+        "estimatedCost": 190,
+        "provenance": {
+            "source": "manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-13T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-13T10:30:37.023Z",
+        "updatedAt": "2025-12-13T10:30:37.023Z"
+    },
+    {
+        "name": "Fried Chicken + Mashed Potatoes (Indian Style)",
+        "dietType": "nonveg",
+        "calories": 820,
+        "protein_g": 45,
+        "carbs_g": 60,
+        "fat_g": 42,
+        "mealWeight_g": 460,
+        "mealType": "dinner",
+        "region": "north",
+        "difficultyLevel": "medium",
+        "cookingTimeMin": 35,
+        "tags": [
+            "nonveg",
+            "high-calorie"
+        ],
+        "allergens": [
+            "gluten"
+        ],
+        "suitableForGoals": [
+            "bulking"
+        ],
+        "ingredientsListFlat": [
+            "chicken",
+            "potatoes",
+            "butter",
+            "breadcrumbs",
+            "spices"
+        ],
+        "estimatedCost": 110,
+        "provenance": {
+            "source": "manual",
+            "confidence": 0.87,
+            "createdAt": "2025-12-13T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-13T10:30:37.023Z",
+        "updatedAt": "2025-12-13T10:30:37.023Z"
+    },
+    {
+        "name": "Kerala Beef Fry + Malabar Parotta",
+        "dietType": "nonveg",
+        "calories": 880,
+        "protein_g": 46,
+        "carbs_g": 70,
+        "fat_g": 44,
+        "mealWeight_g": 480,
+        "mealType": "dinner",
+        "region": "south",
+        "difficultyLevel": "hard",
+        "cookingTimeMin": 70,
+        "tags": [
+            "nonveg",
+            "high-calorie"
+        ],
+        "allergens": [
+            "gluten"
+        ],
+        "suitableForGoals": [
+            "bulking"
+        ],
+        "ingredientsListFlat": [
+            "beef",
+            "coconut oil",
+            "black pepper",
+            "malabar parotta"
+        ],
+        "estimatedCost": 160,
+        "provenance": {
+            "source": "regional+manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-13T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-13T10:30:37.023Z",
+        "updatedAt": "2025-12-13T10:30:37.023Z"
+    },
+    {
+        "name": "Uttapam Lite",
+        "dietType": "vegetarian",
+        "calories": 280,
+        "protein_g": 7,
+        "carbs_g": 40,
+        "fat_g": 7,
+        "mealWeight_g": 160,
+        "mealType": "breakfast",
+        "region": "south",
+        "difficultyLevel": "medium",
+        "cookingTimeMin": 18,
+        "tags": [
+            "vegetarian"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "dosa batter",
+            "onion",
+            "tomato",
+            "chili"
+        ],
+        "estimatedCost": 24,
+        "provenance": {
+            "source": "INDB+manual",
+            "confidence": 0.88,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.910Z",
+        "updatedAt": "2025-12-12T11:51:44.910Z"
+    },
+    {
+        "name": "Ragi Dosa",
+        "dietType": "vegetarian",
+        "calories": 250,
+        "protein_g": 6,
+        "carbs_g": 40,
+        "fat_g": 6,
+        "mealWeight_g": 150,
+        "mealType": "breakfast",
+        "region": "south",
+        "difficultyLevel": "medium",
+        "cookingTimeMin": 20,
+        "tags": [
+            "high-fiber",
+            "low-oil"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "fast"
+        ],
+        "ingredientsListFlat": [
+            "ragi flour",
+            "water",
+            "salt"
+        ],
+        "estimatedCost": 26,
+        "provenance": {
+            "source": "INDB+manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.910Z",
+        "updatedAt": "2025-12-12T11:51:44.910Z"
+    },
+    {
+        "name": "Upma + Coconut Chutney",
+        "dietType": "vegetarian",
+        "calories": 310,
+        "protein_g": 6,
+        "carbs_g": 42,
+        "fat_g": 10,
+        "mealWeight_g": 170,
+        "mealType": "breakfast",
+        "region": "south",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 15,
+        "tags": [
+            "vegetarian"
+        ],
+        "allergens": [
+            "coconut"
+        ],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "semolina",
+            "vegetables",
+            "coconut",
+            "mustard seeds"
+        ],
+        "estimatedCost": 22,
+        "provenance": {
+            "source": "INDB+manual",
+            "confidence": 0.87,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.910Z",
+        "updatedAt": "2025-12-12T11:51:44.910Z"
+    },
+    {
+        "name": "Idiyappam + Light Vegetable Stew",
+        "dietType": "vegetarian",
+        "calories": 300,
+        "protein_g": 5,
+        "carbs_g": 52,
+        "fat_g": 6,
+        "mealWeight_g": 200,
+        "mealType": "breakfast",
+        "region": "south",
+        "difficultyLevel": "medium",
+        "cookingTimeMin": 25,
+        "tags": [
+            "light"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "idiyappam",
+            "vegetable stew",
+            "coconut milk (small)"
+        ],
+        "estimatedCost": 30,
+        "provenance": {
+            "source": "INDB+manual",
+            "confidence": 0.86,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.910Z",
+        "updatedAt": "2025-12-12T11:51:44.910Z"
+    },
+    {
+        "name": "Banana + Peanuts Bowl",
+        "dietType": "vegetarian",
+        "calories": 280,
+        "protein_g": 7,
+        "carbs_g": 35,
+        "fat_g": 12,
+        "mealWeight_g": 120,
+        "mealType": "breakfast",
+        "region": "south",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 5,
+        "tags": [
+            "budget",
+            "kid-friendly"
+        ],
+        "allergens": [
+            "peanut"
+        ],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "banana",
+            "peanuts"
+        ],
+        "estimatedCost": 18,
+        "provenance": {
+            "source": "INDB+manual",
+            "confidence": 0.85,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.910Z",
+        "updatedAt": "2025-12-12T11:51:44.910Z"
+    },
+    {
+        "name": "Curd Rice (Light Breakfast)",
+        "dietType": "vegetarian",
+        "calories": 280,
+        "protein_g": 6,
+        "carbs_g": 42,
+        "fat_g": 8,
+        "mealWeight_g": 200,
+        "mealType": "breakfast",
+        "region": "south",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 10,
+        "tags": [
+            "light"
+        ],
+        "allergens": [
+            "dairy"
+        ],
+        "suitableForGoals": [
+            "fast"
+        ],
+        "ingredientsListFlat": [
+            "cooked rice",
+            "curd",
+            "mustard",
+            "curry leaves"
+        ],
+        "estimatedCost": 18,
+        "provenance": {
+            "source": "INDB+manual",
+            "confidence": 0.88,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.910Z",
+        "updatedAt": "2025-12-12T11:51:44.910Z"
+    },
+    {
+        "name": "Vegetable Semiya Upma",
+        "dietType": "vegetarian",
+        "calories": 320,
+        "protein_g": 7,
+        "carbs_g": 50,
+        "fat_g": 6,
+        "mealWeight_g": 200,
+        "mealType": "breakfast",
+        "region": "south",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 15,
+        "tags": [
+            "vegetarian"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "semiya",
+            "vegetables",
+            "mustard seeds"
+        ],
+        "estimatedCost": 20,
+        "provenance": {
+            "source": "INDB+manual",
+            "confidence": 0.86,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.910Z",
+        "updatedAt": "2025-12-12T11:51:44.910Z"
+    },
+    {
+        "name": "Ragi Porridge",
+        "dietType": "vegetarian",
+        "calories": 280,
+        "protein_g": 9,
+        "carbs_g": 40,
+        "fat_g": 6,
+        "mealWeight_g": 220,
+        "mealType": "breakfast",
+        "region": "south",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 12,
+        "tags": [
+            "high-fiber"
+        ],
+        "allergens": [
+            "dairy"
+        ],
+        "suitableForGoals": [
+            "fast"
+        ],
+        "ingredientsListFlat": [
+            "ragi flour",
+            "milk",
+            "jaggery (optional)"
+        ],
+        "estimatedCost": 24,
+        "provenance": {
+            "source": "INDB+manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.910Z",
+        "updatedAt": "2025-12-12T11:51:44.910Z"
+    },
+    {
+        "name": "Steamed Sprouts Bowl",
+        "dietType": "vegetarian",
+        "calories": 230,
+        "protein_g": 14,
+        "carbs_g": 30,
+        "fat_g": 3,
+        "mealWeight_g": 180,
+        "mealType": "breakfast",
+        "region": "south",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 10,
+        "tags": [
+            "high-protein",
+            "low-oil"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "fast"
+        ],
+        "ingredientsListFlat": [
+            "moong sprouts",
+            "tomato",
+            "lemon"
+        ],
+        "estimatedCost": 20,
+        "provenance": {
+            "source": "INDB+manual",
+            "confidence": 0.92,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.910Z",
+        "updatedAt": "2025-12-12T11:51:44.910Z"
+    },
+    {
+        "name": "Fruit Bowl (South)",
+        "dietType": "vegetarian",
+        "calories": 200,
+        "protein_g": 2,
+        "carbs_g": 48,
+        "fat_g": 1,
+        "mealWeight_g": 200,
+        "mealType": "breakfast",
+        "region": "south",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 5,
+        "tags": [
+            "light"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "fast"
+        ],
+        "ingredientsListFlat": [
+            "mango",
+            "banana",
+            "papaya",
+            "seasonal fruits"
+        ],
+        "estimatedCost": 30,
+        "provenance": {
+            "source": "INDB+manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.910Z",
+        "updatedAt": "2025-12-12T11:51:44.910Z"
+    },
+    {
+        "name": "Rava Idli Lite",
+        "dietType": "vegetarian",
+        "calories": 290,
+        "protein_g": 8,
+        "carbs_g": 40,
+        "fat_g": 8,
+        "mealWeight_g": 200,
+        "mealType": "breakfast",
+        "region": "south",
+        "difficultyLevel": "medium",
+        "cookingTimeMin": 20,
+        "tags": [
+            "light"
+        ],
+        "allergens": [
+            "gluten"
+        ],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "rava",
+            "yogurt",
+            "vegetables"
+        ],
+        "estimatedCost": 22,
+        "provenance": {
+            "source": "INDB+manual",
+            "confidence": 0.86,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.910Z",
+        "updatedAt": "2025-12-12T11:51:44.910Z"
+    },
+    {
+        "name": "Sambar Rice Lite",
+        "dietType": "vegetarian",
+        "calories": 360,
+        "protein_g": 10,
+        "carbs_g": 64,
+        "fat_g": 6,
+        "mealWeight_g": 300,
+        "mealType": "lunch",
+        "region": "south",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 25,
+        "tags": [
+            "vegetarian",
+            "budget"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "rice",
+            "sambar",
+            "lentils",
+            "vegetables"
+        ],
+        "estimatedCost": 24,
+        "provenance": {
+            "source": "INDB+manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.910Z",
+        "updatedAt": "2025-12-12T11:51:44.910Z"
+    },
+    {
+        "name": "Rasam Rice + Veg Poriyal",
+        "dietType": "vegetarian",
+        "calories": 350,
+        "protein_g": 9,
+        "carbs_g": 58,
+        "fat_g": 7,
+        "mealWeight_g": 300,
+        "mealType": "lunch",
+        "region": "south",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 20,
+        "tags": [
+            "light"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "fast",
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "rice",
+            "rasam",
+            "vegetable poriyal"
+        ],
+        "estimatedCost": 22,
+        "provenance": {
+            "source": "INDB+manual",
+            "confidence": 0.88,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.910Z",
+        "updatedAt": "2025-12-12T11:51:44.910Z"
+    },
+    {
+        "name": "Curd Rice Lite (Lunch)",
+        "dietType": "vegetarian",
+        "calories": 310,
+        "protein_g": 8,
+        "carbs_g": 50,
+        "fat_g": 8,
+        "mealWeight_g": 220,
+        "mealType": "lunch",
+        "region": "south",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 10,
+        "tags": [
+            "light"
+        ],
+        "allergens": [
+            "dairy"
+        ],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "cooked rice",
+            "curd",
+            "seasonings"
+        ],
+        "estimatedCost": 18,
+        "provenance": {
+            "source": "INDB+manual",
+            "confidence": 0.89,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.910Z",
+        "updatedAt": "2025-12-12T11:51:44.910Z"
+    },
+    {
+        "name": "Fish Curry + Rice Small Portion (Lunch)",
+        "dietType": "fish",
+        "calories": 380,
+        "protein_g": 28,
+        "carbs_g": 42,
+        "fat_g": 10,
+        "mealWeight_g": 260,
+        "mealType": "lunch",
+        "region": "south",
+        "difficultyLevel": "medium",
+        "cookingTimeMin": 30,
+        "tags": [
+            "nonveg",
+            "omega-rich"
+        ],
+        "allergens": [
+            "fish"
+        ],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "fish",
+            "curry spices",
+            "rice",
+            "coconut milk (small)"
+        ],
+        "estimatedCost": 90,
+        "provenance": {
+            "source": "INDB+manual",
+            "confidence": 0.92,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.910Z",
+        "updatedAt": "2025-12-12T11:51:44.910Z"
+    },
+    {
+        "name": "Veg Sambar + 1 Ragi Roti",
+        "dietType": "vegetarian",
+        "calories": 320,
+        "protein_g": 9,
+        "carbs_g": 52,
+        "fat_g": 6,
+        "mealWeight_g": 250,
+        "mealType": "lunch",
+        "region": "south",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 25,
+        "tags": [
+            "high-fiber",
+            "light"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "fast",
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "sambar",
+            "ragi roti",
+            "vegetables"
+        ],
+        "estimatedCost": 26,
+        "provenance": {
+            "source": "INDB+manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.910Z",
+        "updatedAt": "2025-12-12T11:51:44.910Z"
+    },
+    {
+        "name": "Paneer Pepper Fry Lite + Rice Small",
+        "dietType": "vegetarian",
+        "calories": 390,
+        "protein_g": 18,
+        "carbs_g": 32,
+        "fat_g": 18,
+        "mealWeight_g": 220,
+        "mealType": "lunch",
+        "region": "south",
+        "difficultyLevel": "medium",
+        "cookingTimeMin": 25,
+        "tags": [
+            "high-protein"
+        ],
+        "allergens": [
+            "dairy"
+        ],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "paneer",
+            "pepper",
+            "rice",
+            "onion"
+        ],
+        "estimatedCost": 60,
+        "provenance": {
+            "source": "INDB+manual",
+            "confidence": 0.88,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.910Z",
+        "updatedAt": "2025-12-12T11:51:44.910Z"
+    },
+    {
+        "name": "Vegetable Biryani Lite",
+        "dietType": "vegetarian",
+        "calories": 420,
+        "protein_g": 10,
+        "carbs_g": 65,
+        "fat_g": 10,
+        "mealWeight_g": 280,
+        "mealType": "lunch",
+        "region": "south",
+        "difficultyLevel": "medium",
+        "cookingTimeMin": 35,
+        "tags": [
+            "vegetarian"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "rice",
+            "mixed vegetables",
+            "spices"
+        ],
+        "estimatedCost": 32,
+        "provenance": {
+            "source": "INDB+manual",
+            "confidence": 0.86,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.910Z",
+        "updatedAt": "2025-12-12T11:51:44.910Z"
+    },
+    {
+        "name": "Chicken Chettinad + Rice Small",
+        "dietType": "nonveg",
+        "calories": 440,
+        "protein_g": 35,
+        "carbs_g": 40,
+        "fat_g": 14,
+        "mealWeight_g": 260,
+        "mealType": "lunch",
+        "region": "south",
+        "difficultyLevel": "hard",
+        "cookingTimeMin": 40,
+        "tags": [
+            "nonveg",
+            "high-protein"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "chicken",
+            "chettinad masala",
+            "rice"
+        ],
+        "estimatedCost": 95,
+        "provenance": {
+            "source": "INDB+manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.910Z",
+        "updatedAt": "2025-12-12T11:51:44.910Z"
+    },
+    {
+        "name": "Veg Kootu + 1 Roti",
+        "dietType": "vegetarian",
+        "calories": 300,
+        "protein_g": 10,
+        "carbs_g": 40,
+        "fat_g": 8,
+        "mealWeight_g": 220,
+        "mealType": "lunch",
+        "region": "south",
+        "difficultyLevel": "medium",
+        "cookingTimeMin": 25,
+        "tags": [
+            "vegetarian",
+            "light"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "fast"
+        ],
+        "ingredientsListFlat": [
+            "vegetables",
+            "lentils",
+            "coconut (small)",
+            "roti"
+        ],
+        "estimatedCost": 24,
+        "provenance": {
+            "source": "INDB+manual",
+            "confidence": 0.87,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.910Z",
+        "updatedAt": "2025-12-12T11:51:44.910Z"
+    },
+    {
+        "name": "Vegetable Stew + Appam",
+        "dietType": "vegetarian",
+        "calories": 360,
+        "protein_g": 6,
+        "carbs_g": 48,
+        "fat_g": 12,
+        "mealWeight_g": 280,
+        "mealType": "lunch",
+        "region": "south",
+        "difficultyLevel": "medium",
+        "cookingTimeMin": 30,
+        "tags": [
+            "vegetarian"
+        ],
+        "allergens": [
+            "coconut"
+        ],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "vegetable stew",
+            "appam",
+            "coconut milk"
+        ],
+        "estimatedCost": 28,
+        "provenance": {
+            "source": "INDB+manual",
+            "confidence": 0.88,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.910Z",
+        "updatedAt": "2025-12-12T11:51:44.910Z"
+    },
+    {
+        "name": "Tomato Rice Lite",
+        "dietType": "vegetarian",
+        "calories": 350,
+        "protein_g": 8,
+        "carbs_g": 60,
+        "fat_g": 6,
+        "mealWeight_g": 240,
+        "mealType": "lunch",
+        "region": "south",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 20,
+        "tags": [
+            "budget"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "rice",
+            "tomato",
+            "spices",
+            "onion"
+        ],
+        "estimatedCost": 20,
+        "provenance": {
+            "source": "INDB+manual",
+            "confidence": 0.86,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.910Z",
+        "updatedAt": "2025-12-12T11:51:44.910Z"
+    },
+    {
+        "name": "Curd + Veg Salad (Lunch)",
+        "dietType": "vegetarian",
+        "calories": 240,
+        "protein_g": 8,
+        "carbs_g": 20,
+        "fat_g": 8,
+        "mealWeight_g": 250,
+        "mealType": "lunch",
+        "region": "south",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 10,
+        "tags": [
+            "light",
+            "low-oil"
+        ],
+        "allergens": [
+            "dairy"
+        ],
+        "suitableForGoals": [
+            "fast"
+        ],
+        "ingredientsListFlat": [
+            "curd",
+            "mixed salad vegetables",
+            "lemon"
+        ],
+        "estimatedCost": 18,
+        "provenance": {
+            "source": "INDB+manual",
+            "confidence": 0.89,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.910Z",
+        "updatedAt": "2025-12-12T11:51:44.910Z"
+    },
+    {
+        "name": "Sprouts Curry + Rice Small",
+        "dietType": "vegetarian",
+        "calories": 330,
+        "protein_g": 16,
+        "carbs_g": 45,
+        "fat_g": 6,
+        "mealWeight_g": 230,
+        "mealType": "lunch",
+        "region": "south",
+        "difficultyLevel": "medium",
+        "cookingTimeMin": 25,
+        "tags": [
+            "high-protein"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "fast",
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "sprouts",
+            "coconut (small)",
+            "rice"
+        ],
+        "estimatedCost": 26,
+        "provenance": {
+            "source": "INDB+manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.910Z",
+        "updatedAt": "2025-12-12T11:51:44.910Z"
+    },
+    {
+        "name": "Soya Curry + Rice Small (Lunch)",
+        "dietType": "vegetarian",
+        "calories": 370,
+        "protein_g": 24,
+        "carbs_g": 40,
+        "fat_g": 9,
+        "mealWeight_g": 220,
+        "mealType": "lunch",
+        "region": "south",
+        "difficultyLevel": "medium",
+        "cookingTimeMin": 20,
+        "tags": [
+            "high-protein"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "fast",
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "soya chunks",
+            "curry masala",
+            "rice"
+        ],
+        "estimatedCost": 32,
+        "provenance": {
+            "source": "INDB+manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.910Z",
+        "updatedAt": "2025-12-12T11:51:44.910Z"
+    },
+    {
+        "name": "Plain Rasam + Idli (Lunch)",
+        "dietType": "vegetarian",
+        "calories": 260,
+        "protein_g": 6,
+        "carbs_g": 40,
+        "fat_g": 4,
+        "mealWeight_g": 200,
+        "mealType": "lunch",
+        "region": "south",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 15,
+        "tags": [
+            "light"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "fast"
+        ],
+        "ingredientsListFlat": [
+            "rasam",
+            "idli"
+        ],
+        "estimatedCost": 18,
+        "provenance": {
+            "source": "INDB+manual",
+            "confidence": 0.87,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.910Z",
+        "updatedAt": "2025-12-12T11:51:44.910Z"
+    },
+    {
+        "name": "Vegetable Soup (South Dinner)",
+        "dietType": "vegetarian",
+        "calories": 140,
+        "protein_g": 4,
+        "carbs_g": 22,
+        "fat_g": 3,
+        "mealWeight_g": 300,
+        "mealType": "dinner",
+        "region": "south",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 15,
+        "tags": [
+            "light"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "fast"
+        ],
+        "ingredientsListFlat": [
+            "mixed vegetables",
+            "vegetable broth",
+            "salt"
+        ],
+        "estimatedCost": 18,
+        "provenance": {
+            "source": "INDB+manual",
+            "confidence": 0.86,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.910Z",
+        "updatedAt": "2025-12-12T11:51:44.910Z"
+    },
+    {
+        "name": "Idli + Chutney Lite (Dinner)",
+        "dietType": "vegetarian",
+        "calories": 290,
+        "protein_g": 7,
+        "carbs_g": 36,
+        "fat_g": 12,
+        "mealWeight_g": 180,
+        "mealType": "dinner",
+        "region": "south",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 20,
+        "tags": [
+            "light"
+        ],
+        "allergens": [
+            "coconut"
+        ],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "idli",
+            "coconut chutney"
+        ],
+        "estimatedCost": 22,
+        "provenance": {
+            "source": "INDB+manual",
+            "confidence": 0.88,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.910Z",
+        "updatedAt": "2025-12-12T11:51:44.910Z"
+    },
+    {
+        "name": "Vegetable Stew Bowl (Dinner)",
+        "dietType": "vegetarian",
+        "calories": 260,
+        "protein_g": 4,
+        "carbs_g": 32,
+        "fat_g": 12,
+        "mealWeight_g": 250,
+        "mealType": "dinner",
+        "region": "south",
+        "difficultyLevel": "medium",
+        "cookingTimeMin": 25,
+        "tags": [
+            "vegetarian"
+        ],
+        "allergens": [
+            "coconut"
+        ],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "vegetable stew",
+            "coconut milk (small)",
+            "spices"
+        ],
+        "estimatedCost": 28,
+        "provenance": {
+            "source": "INDB+manual",
+            "confidence": 0.87,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.910Z",
+        "updatedAt": "2025-12-12T11:51:44.910Z"
+    },
+    {
+        "name": "Sambar + Vegetables (Dinner)",
+        "dietType": "vegetarian",
+        "calories": 230,
+        "protein_g": 8,
+        "carbs_g": 32,
+        "fat_g": 4,
+        "mealWeight_g": 350,
+        "mealType": "dinner",
+        "region": "south",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 20,
+        "tags": [
+            "light",
+            "low-oil"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "fast"
+        ],
+        "ingredientsListFlat": [
+            "sambar",
+            "mixed vegetables"
+        ],
+        "estimatedCost": 20,
+        "provenance": {
+            "source": "INDB+manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.910Z",
+        "updatedAt": "2025-12-12T11:51:44.910Z"
+    },
+    {
+        "name": "Grilled Fish + Salad (Dinner)",
+        "dietType": "fish",
+        "calories": 330,
+        "protein_g": 32,
+        "carbs_g": 10,
+        "fat_g": 12,
+        "mealWeight_g": 270,
+        "mealType": "dinner",
+        "region": "south",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 20,
+        "tags": [
+            "high-protein",
+            "low-oil"
+        ],
+        "allergens": [
+            "fish"
+        ],
+        "suitableForGoals": [
+            "fast"
+        ],
+        "ingredientsListFlat": [
+            "fish",
+            "lettuce",
+            "cucumber",
+            "olive oil"
+        ],
+        "estimatedCost": 95,
+        "provenance": {
+            "source": "INDB+manual",
+            "confidence": 0.93,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.910Z",
+        "updatedAt": "2025-12-12T11:51:44.910Z"
+    },
+    {
+        "name": "Ragi Mudde + Sambar",
+        "dietType": "vegetarian",
+        "calories": 360,
+        "protein_g": 8,
+        "carbs_g": 70,
+        "fat_g": 3,
+        "mealWeight_g": 270,
+        "mealType": "dinner",
+        "region": "south",
+        "difficultyLevel": "medium",
+        "cookingTimeMin": 25,
+        "tags": [
+            "high-fiber"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "ragi ball",
+            "sambar"
+        ],
+        "estimatedCost": 22,
+        "provenance": {
+            "source": "INDB+manual",
+            "confidence": 0.86,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.910Z",
+        "updatedAt": "2025-12-12T11:51:44.910Z"
+    },
+    {
+        "name": "Roti + Kootu Lite",
+        "dietType": "vegetarian",
+        "calories": 270,
+        "protein_g": 9,
+        "carbs_g": 42,
+        "fat_g": 5,
+        "mealWeight_g": 200,
+        "mealType": "dinner",
+        "region": "south",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 20,
+        "tags": [
+            "light"
+        ],
+        "allergens": [
+            "gluten"
+        ],
+        "suitableForGoals": [
+            "fast"
+        ],
+        "ingredientsListFlat": [
+            "roti",
+            "kootu",
+            "vegetables",
+            "lentils"
+        ],
+        "estimatedCost": 20,
+        "provenance": {
+            "source": "INDB+manual",
+            "confidence": 0.88,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.910Z",
+        "updatedAt": "2025-12-12T11:51:44.910Z"
+    },
+    {
+        "name": "Clear Rasam + Idli",
+        "dietType": "vegetarian",
+        "calories": 250,
+        "protein_g": 6,
+        "carbs_g": 38,
+        "fat_g": 4,
+        "mealWeight_g": 200,
+        "mealType": "dinner",
+        "region": "south",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 12,
+        "tags": [
+            "light"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "fast"
+        ],
+        "ingredientsListFlat": [
+            "rasam",
+            "idli"
+        ],
+        "estimatedCost": 16,
+        "provenance": {
+            "source": "INDB+manual",
+            "confidence": 0.88,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.910Z",
+        "updatedAt": "2025-12-12T11:51:44.910Z"
+    },
+    {
+        "name": "Pongal Lite Dinner",
+        "dietType": "vegetarian",
+        "calories": 300,
+        "protein_g": 8,
+        "carbs_g": 45,
+        "fat_g": 8,
+        "mealWeight_g": 230,
+        "mealType": "dinner",
+        "region": "south",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 20,
+        "tags": [
+            "light"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "rice",
+            "moong dal",
+            "pepper",
+            "ghee (small)"
+        ],
+        "estimatedCost": 20,
+        "provenance": {
+            "source": "INDB+manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.910Z",
+        "updatedAt": "2025-12-12T11:51:44.910Z"
+    },
+    {
+        "name": "Idiyappam + Stew (Lite)",
+        "dietType": "vegetarian",
+        "calories": 290,
+        "protein_g": 5,
+        "carbs_g": 48,
+        "fat_g": 7,
+        "mealWeight_g": 200,
+        "mealType": "dinner",
+        "region": "south",
+        "difficultyLevel": "medium",
+        "cookingTimeMin": 25,
+        "tags": [
+            "light"
+        ],
+        "allergens": [
+            "coconut"
+        ],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "idiyappam",
+            "vegetable stew"
+        ],
+        "estimatedCost": 26,
+        "provenance": {
+            "source": "INDB+manual",
+            "confidence": 0.87,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.910Z",
+        "updatedAt": "2025-12-12T11:51:44.910Z"
+    },
+    {
+        "name": "Vegetable Salad Bowl (South Dinner)",
+        "dietType": "vegetarian",
+        "calories": 150,
+        "protein_g": 3,
+        "carbs_g": 25,
+        "fat_g": 2,
+        "mealWeight_g": 200,
+        "mealType": "dinner",
+        "region": "south",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 8,
+        "tags": [
+            "light",
+            "low-oil"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "fast"
+        ],
+        "ingredientsListFlat": [
+            "lettuce",
+            "cucumber",
+            "carrot",
+            "tomato"
+        ],
+        "estimatedCost": 18,
+        "provenance": {
+            "source": "INDB+manual",
+            "confidence": 0.85,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.910Z",
+        "updatedAt": "2025-12-12T11:51:44.910Z"
+    },
+    {
+        "name": "Curd Bowl + Sprouts (Dinner)",
+        "dietType": "vegetarian",
+        "calories": 260,
+        "protein_g": 16,
+        "carbs_g": 30,
+        "fat_g": 6,
+        "mealWeight_g": 220,
+        "mealType": "dinner",
+        "region": "south",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 10,
+        "tags": [
+            "high-protein"
+        ],
+        "allergens": [
+            "dairy"
+        ],
+        "suitableForGoals": [
+            "fast"
+        ],
+        "ingredientsListFlat": [
+            "curd",
+            "sprouts",
+            "cucumber"
+        ],
+        "estimatedCost": 26,
+        "provenance": {
+            "source": "INDB+manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.910Z",
+        "updatedAt": "2025-12-12T11:51:44.910Z"
+    },
+    {
+        "name": "Lentil Soup South Style",
+        "dietType": "vegetarian",
+        "calories": 200,
+        "protein_g": 12,
+        "carbs_g": 28,
+        "fat_g": 3,
+        "mealWeight_g": 250,
+        "mealType": "dinner",
+        "region": "south",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 20,
+        "tags": [
+            "light",
+            "high-protein"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "fast"
+        ],
+        "ingredientsListFlat": [
+            "dal",
+            "tomato",
+            "cumin",
+            "pepper"
+        ],
+        "estimatedCost": 18,
+        "provenance": {
+            "source": "INDB+manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.910Z",
+        "updatedAt": "2025-12-12T11:51:44.910Z"
+    },
+    {
+        "name": "Chicken Stew Lite (South Dinner)",
+        "dietType": "nonveg",
+        "calories": 280,
+        "protein_g": 24,
+        "carbs_g": 6,
+        "fat_g": 12,
+        "mealWeight_g": 260,
+        "mealType": "dinner",
+        "region": "south",
+        "difficultyLevel": "medium",
+        "cookingTimeMin": 30,
+        "tags": [
+            "nonveg",
+            "high-protein"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "chicken",
+            "vegetables",
+            "coconut milk (small)"
+        ],
+        "estimatedCost": 85,
+        "provenance": {
+            "source": "INDB+manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.910Z",
+        "updatedAt": "2025-12-12T11:51:44.910Z"
+    },
+    {
+        "name": "Soya Curry + Idli (Dinner)",
+        "dietType": "vegetarian",
+        "calories": 320,
+        "protein_g": 20,
+        "carbs_g": 36,
+        "fat_g": 8,
+        "mealWeight_g": 200,
+        "mealType": "dinner",
+        "region": "south",
+        "difficultyLevel": "medium",
+        "cookingTimeMin": 20,
+        "tags": [
+            "high-protein"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "fast",
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "soya chunks",
+            "idli",
+            "spices"
+        ],
+        "estimatedCost": 28,
+        "provenance": {
+            "source": "INDB+manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.910Z",
+        "updatedAt": "2025-12-12T11:51:44.910Z"
+    },
+    {
+        "name": "Moong Dal Chilla",
+        "dietType": "vegetarian",
+        "calories": 280,
+        "protein_g": 15,
+        "carbs_g": 32,
+        "fat_g": 6,
+        "mealWeight_g": 120,
+        "mealType": "breakfast",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 15,
+        "tags": [
+            "high-protein",
+            "low-oil",
+            "budget"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "fast",
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "moong dal",
+            "onion",
+            "green chili",
+            "coriander",
+            "spices"
+        ],
+        "estimatedCost": 25,
+        "provenance": {
+            "source": "IFCT+manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.909Z",
+        "updatedAt": "2025-12-12T11:51:44.909Z"
+    },
+    {
+        "name": "Sprouts Salad Bowl",
+        "dietType": "vegetarian",
+        "calories": 250,
+        "protein_g": 16,
+        "carbs_g": 35,
+        "fat_g": 2,
+        "mealWeight_g": 200,
+        "mealType": "breakfast",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 10,
+        "tags": [
+            "high-protein",
+            "low-oil",
+            "low-carb"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "fast",
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "moong sprouts",
+            "tomato",
+            "cucumber",
+            "lemon",
+            "salt"
+        ],
+        "estimatedCost": 30,
+        "provenance": {
+            "source": "IFCT+manual",
+            "confidence": 0.92,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.909Z",
+        "updatedAt": "2025-12-12T11:51:44.909Z"
+    },
+    {
+        "name": "Oats Upma",
+        "dietType": "vegetarian",
+        "calories": 300,
+        "protein_g": 9,
+        "carbs_g": 45,
+        "fat_g": 7,
+        "mealWeight_g": 180,
+        "mealType": "breakfast",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 12,
+        "tags": [
+            "high-fiber",
+            "low-oil"
+        ],
+        "allergens": [
+            "gluten"
+        ],
+        "suitableForGoals": [
+            "fast",
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "oats",
+            "vegetables",
+            "mustard",
+            "curry leaves"
+        ],
+        "estimatedCost": 28,
+        "provenance": {
+            "source": "IFCT+manual",
+            "confidence": 0.88,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.909Z",
+        "updatedAt": "2025-12-12T11:51:44.909Z"
+    },
+    {
+        "name": "Vegetable Poha",
+        "dietType": "vegetarian",
+        "calories": 290,
+        "protein_g": 6,
+        "carbs_g": 48,
+        "fat_g": 6,
+        "mealWeight_g": 170,
+        "mealType": "breakfast",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 12,
+        "tags": [
+            "low-oil",
+            "budget"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "flattened rice",
+            "onion",
+            "peanut",
+            "turmeric",
+            "mustard"
+        ],
+        "estimatedCost": 20,
+        "provenance": {
+            "source": "IFCT+manual",
+            "confidence": 0.86,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.909Z",
+        "updatedAt": "2025-12-12T11:51:44.909Z"
+    },
+    {
+        "name": "Paneer Bhurji (Lite)",
+        "dietType": "vegetarian",
+        "calories": 320,
+        "protein_g": 20,
+        "carbs_g": 10,
+        "fat_g": 18,
+        "mealWeight_g": 140,
+        "mealType": "breakfast",
+        "region": "north",
+        "difficultyLevel": "medium",
+        "cookingTimeMin": 15,
+        "tags": [
+            "high-protein"
+        ],
+        "allergens": [
+            "dairy"
+        ],
+        "suitableForGoals": [
+            "fast",
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "paneer",
+            "tomato",
+            "onion",
+            "turmeric",
+            "pepper"
+        ],
+        "estimatedCost": 45,
+        "provenance": {
+            "source": "IFCT+manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.909Z",
+        "updatedAt": "2025-12-12T11:51:44.909Z"
+    },
+    {
+        "name": "Stuffed Vegetable Paratha (Lite)",
+        "dietType": "vegetarian",
+        "calories": 350,
+        "protein_g": 10,
+        "carbs_g": 52,
+        "fat_g": 8,
+        "mealWeight_g": 150,
+        "mealType": "breakfast",
+        "region": "north",
+        "difficultyLevel": "medium",
+        "cookingTimeMin": 25,
+        "tags": [
+            "budget",
+            "kid-friendly"
+        ],
+        "allergens": [
+            "gluten"
+        ],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "wheat flour",
+            "mixed vegetables",
+            "spices",
+            "oil"
+        ],
+        "estimatedCost": 30,
+        "provenance": {
+            "source": "IFCT+manual",
+            "confidence": 0.85,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.909Z",
+        "updatedAt": "2025-12-12T11:51:44.909Z"
+    },
+    {
+        "name": "Curd + Fruits Bowl",
+        "dietType": "vegetarian",
+        "calories": 260,
+        "protein_g": 6,
+        "carbs_g": 42,
+        "fat_g": 6,
+        "mealWeight_g": 200,
+        "mealType": "breakfast",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 5,
+        "tags": [
+            "light",
+            "low-oil"
+        ],
+        "allergens": [
+            "dairy"
+        ],
+        "suitableForGoals": [
+            "fast",
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "curd",
+            "banana",
+            "apple",
+            "seasonal fruits"
+        ],
+        "estimatedCost": 35,
+        "provenance": {
+            "source": "IFCT+manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.909Z",
+        "updatedAt": "2025-12-12T11:51:44.909Z"
+    },
+    {
+        "name": "Egg Omelette + Toast",
+        "dietType": "egg",
+        "calories": 310,
+        "protein_g": 18,
+        "carbs_g": 14,
+        "fat_g": 18,
+        "mealWeight_g": 160,
+        "mealType": "breakfast",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 10,
+        "tags": [
+            "high-protein",
+            "low-oil"
+        ],
+        "allergens": [
+            "egg",
+            "gluten"
+        ],
+        "suitableForGoals": [
+            "fast",
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "eggs",
+            "wheat toast",
+            "salt",
+            "pepper"
+        ],
+        "estimatedCost": 40,
+        "provenance": {
+            "source": "IFCT+manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.909Z",
+        "updatedAt": "2025-12-12T11:51:44.909Z"
+    },
+    {
+        "name": "Banana Smoothie (Lite)",
+        "dietType": "vegetarian",
+        "calories": 280,
+        "protein_g": 8,
+        "carbs_g": 50,
+        "fat_g": 4,
+        "mealWeight_g": 200,
+        "mealType": "breakfast",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 5,
+        "tags": [
+            "light"
+        ],
+        "allergens": [
+            "dairy"
+        ],
+        "suitableForGoals": [
+            "fast"
+        ],
+        "ingredientsListFlat": [
+            "banana",
+            "curd",
+            "water",
+            "cardamom"
+        ],
+        "estimatedCost": 25,
+        "provenance": {
+            "source": "IFCT+manual",
+            "confidence": 0.88,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.909Z",
+        "updatedAt": "2025-12-12T11:51:44.909Z"
+    },
+    {
+        "name": "Peanut Butter Toast (Lite)",
+        "dietType": "vegetarian",
+        "calories": 270,
+        "protein_g": 8,
+        "carbs_g": 26,
+        "fat_g": 14,
+        "mealWeight_g": 90,
+        "mealType": "breakfast",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 5,
+        "tags": [
+            "budget",
+            "kid-friendly"
+        ],
+        "allergens": [
+            "peanut",
+            "gluten"
+        ],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "bread",
+            "peanut butter"
+        ],
+        "estimatedCost": 20,
+        "provenance": {
+            "source": "IFCT+manual",
+            "confidence": 0.86,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.909Z",
+        "updatedAt": "2025-12-12T11:51:44.909Z"
+    },
+    {
+        "name": "Rava Upma (Lite)",
+        "dietType": "vegetarian",
+        "calories": 310,
+        "protein_g": 7,
+        "carbs_g": 48,
+        "fat_g": 7,
+        "mealWeight_g": 180,
+        "mealType": "breakfast",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 15,
+        "tags": [
+            "low-oil"
+        ],
+        "allergens": [
+            "gluten"
+        ],
+        "suitableForGoals": [
+            "fast",
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "rava",
+            "vegetables",
+            "mustard",
+            "curry leaves"
+        ],
+        "estimatedCost": 22,
+        "provenance": {
+            "source": "IFCT+manual",
+            "confidence": 0.87,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.909Z",
+        "updatedAt": "2025-12-12T11:51:44.909Z"
+    },
+    {
+        "name": "Dalia Porridge",
+        "dietType": "vegetarian",
+        "calories": 330,
+        "protein_g": 10,
+        "carbs_g": 50,
+        "fat_g": 6,
+        "mealWeight_g": 200,
+        "mealType": "breakfast",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 12,
+        "tags": [
+            "high-fiber",
+            "light"
+        ],
+        "allergens": [
+            "dairy"
+        ],
+        "suitableForGoals": [
+            "fast",
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "broken wheat",
+            "milk",
+            "cardamom"
+        ],
+        "estimatedCost": 28,
+        "provenance": {
+            "source": "IFCT+manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.909Z",
+        "updatedAt": "2025-12-12T11:51:44.909Z"
+    },
+    {
+        "name": "Masala Chai + Lite Sandwich",
+        "dietType": "vegetarian",
+        "calories": 300,
+        "protein_g": 8,
+        "carbs_g": 40,
+        "fat_g": 10,
+        "mealWeight_g": 230,
+        "mealType": "breakfast",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 10,
+        "tags": [
+            "kid-friendly"
+        ],
+        "allergens": [
+            "gluten",
+            "dairy"
+        ],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "tea",
+            "milk",
+            "veg sandwich",
+            "bread"
+        ],
+        "estimatedCost": 18,
+        "provenance": {
+            "source": "IFCT+manual",
+            "confidence": 0.85,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.909Z",
+        "updatedAt": "2025-12-12T11:51:44.909Z"
+    },
+    {
+        "name": "Fruit Bowl",
+        "dietType": "vegetarian",
+        "calories": 200,
+        "protein_g": 2,
+        "carbs_g": 48,
+        "fat_g": 1,
+        "mealWeight_g": 200,
+        "mealType": "breakfast",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 5,
+        "tags": [
+            "light",
+            "budget"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "fast"
+        ],
+        "ingredientsListFlat": [
+            "apple",
+            "banana",
+            "pomegranate",
+            "seasonal fruits"
+        ],
+        "estimatedCost": 35,
+        "provenance": {
+            "source": "IFCT+manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.909Z",
+        "updatedAt": "2025-12-12T11:51:44.909Z"
+    },
+    {
+        "name": "Paneer Sandwich (Lite)",
+        "dietType": "vegetarian",
+        "calories": 330,
+        "protein_g": 16,
+        "carbs_g": 32,
+        "fat_g": 12,
+        "mealWeight_g": 110,
+        "mealType": "breakfast",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 8,
+        "tags": [
+            "high-protein",
+            "kid-friendly"
+        ],
+        "allergens": [
+            "dairy",
+            "gluten"
+        ],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "paneer",
+            "bread",
+            "tomato",
+            "mint"
+        ],
+        "estimatedCost": 40,
+        "provenance": {
+            "source": "IFCT+manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.909Z",
+        "updatedAt": "2025-12-12T11:51:44.909Z"
+    },
+    {
+        "name": "Dal + 1 Roti (Lite)",
+        "dietType": "vegetarian",
+        "calories": 350,
+        "protein_g": 16,
+        "carbs_g": 55,
+        "fat_g": 6,
+        "mealWeight_g": 210,
+        "mealType": "lunch",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 20,
+        "tags": [
+            "light",
+            "budget"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "fast",
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "moong dal",
+            "ghee (low)",
+            "spices",
+            "roti"
+        ],
+        "estimatedCost": 30,
+        "provenance": {
+            "source": "IFCT+manual",
+            "confidence": 0.92,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.909Z",
+        "updatedAt": "2025-12-12T11:51:44.909Z"
+    },
+    {
+        "name": "Rajma (Lite) + Rice Small Portion",
+        "dietType": "vegetarian",
+        "calories": 420,
+        "protein_g": 17,
+        "carbs_g": 68,
+        "fat_g": 6,
+        "mealWeight_g": 270,
+        "mealType": "lunch",
+        "region": "north",
+        "difficultyLevel": "medium",
+        "cookingTimeMin": 40,
+        "tags": [
+            "budget"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "rajma",
+            "rice",
+            "onion",
+            "tomato",
+            "spices"
+        ],
+        "estimatedCost": 35,
+        "provenance": {
+            "source": "IFCT+manual",
+            "confidence": 0.88,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.909Z",
+        "updatedAt": "2025-12-12T11:51:44.909Z"
+    },
+    {
+        "name": "Chole (Low Oil) + 1 Roti",
+        "dietType": "vegetarian",
+        "calories": 380,
+        "protein_g": 14,
+        "carbs_g": 56,
+        "fat_g": 9,
+        "mealWeight_g": 210,
+        "mealType": "lunch",
+        "region": "north",
+        "difficultyLevel": "medium",
+        "cookingTimeMin": 35,
+        "tags": [
+            "low-oil",
+            "budget"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "chickpeas",
+            "tomato",
+            "onion",
+            "garam masala",
+            "roti"
+        ],
+        "estimatedCost": 28,
+        "provenance": {
+            "source": "IFCT+manual",
+            "confidence": 0.87,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.909Z",
+        "updatedAt": "2025-12-12T11:51:44.909Z"
+    },
+    {
+        "name": "Paneer Curry Lite + 1 Roti",
+        "dietType": "vegetarian",
+        "calories": 400,
+        "protein_g": 20,
+        "carbs_g": 30,
+        "fat_g": 18,
+        "mealWeight_g": 200,
+        "mealType": "lunch",
+        "region": "north",
+        "difficultyLevel": "medium",
+        "cookingTimeMin": 30,
+        "tags": [
+            "high-protein"
+        ],
+        "allergens": [
+            "dairy"
+        ],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "paneer",
+            "tomato",
+            "onion",
+            "spices",
+            "roti"
+        ],
+        "estimatedCost": 55,
+        "provenance": {
+            "source": "IFCT+manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.909Z",
+        "updatedAt": "2025-12-12T11:51:44.909Z"
+    },
+    {
+       
+        "name": "Vegetable Khichdi (Lite)",
+        "dietType": "vegetarian",
+        "calories": 360,
+        "protein_g": 14,
+        "carbs_g": 58,
+        "fat_g": 5,
+        "mealWeight_g": 260,
+        "mealType": "lunch",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 30,
+        "tags": [
+            "light",
+            "low-oil"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "fast",
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "rice",
+            "moong dal",
+            "vegetables",
+            "turmeric"
+        ],
+        "estimatedCost": 22,
+        "provenance": {
+            "source": "IFCT+manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.909Z",
+        "updatedAt": "2025-12-12T11:51:44.909Z"
+    },
+    {
+        
+        "name": "Grilled Chicken + Rice Small Portion",
+        "dietType": "nonveg",
+        "calories": 430,
+        "protein_g": 38,
+        "carbs_g": 35,
+        "fat_g": 12,
+        "mealWeight_g": 250,
+        "mealType": "lunch",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 25,
+        "tags": [
+            "high-protein",
+            "low-oil"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "fast",
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "chicken breast",
+            "rice",
+            "pepper",
+            "lemon"
+        ],
+        "estimatedCost": 80,
+        "provenance": {
+            "source": "IFCT+manual",
+            "confidence": 0.93,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.909Z",
+        "updatedAt": "2025-12-12T11:51:44.909Z"
+    },
+    {
+        
+        "name": "Vegetable Pulao Lite + Curd",
+        "dietType": "vegetarian",
+        "calories": 380,
+        "protein_g": 11,
+        "carbs_g": 62,
+        "fat_g": 8,
+        "mealWeight_g": 260,
+        "mealType": "lunch",
+        "region": "north",
+        "difficultyLevel": "medium",
+        "cookingTimeMin": 30,
+        "tags": [
+            "vegetarian",
+            "budget"
+        ],
+        "allergens": [
+            "dairy"
+        ],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "rice",
+            "mixed vegetables",
+            "curd",
+            "spices"
+        ],
+        "estimatedCost": 30,
+        "provenance": {
+            "source": "IFCT+manual",
+            "confidence": 0.86,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.909Z",
+        "updatedAt": "2025-12-12T11:51:44.909Z"
+    },
+    {
+        
+        "name": "Dal Tadka Lite + Rice Small Portion",
+        "dietType": "vegetarian",
+        "calories": 350,
+        "protein_g": 15,
+        "carbs_g": 50,
+        "fat_g": 9,
+        "mealWeight_g": 210,
+        "mealType": "lunch",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 20,
+        "tags": [
+            "light"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "fast"
+        ],
+        "ingredientsListFlat": [
+            "toor dal",
+            "ghee (small)",
+            "rice"
+        ],
+        "estimatedCost": 24,
+        "provenance": {
+            "source": "IFCT+manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.909Z",
+        "updatedAt": "2025-12-12T11:51:44.909Z"
+    },
+    {
+        
+        "name": "Chicken Salad Bowl",
+        "dietType": "nonveg",
+        "calories": 300,
+        "protein_g": 36,
+        "carbs_g": 10,
+        "fat_g": 8,
+        "mealWeight_g": 270,
+        "mealType": "lunch",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 15,
+        "tags": [
+            "high-protein",
+            "low-oil",
+            "low-carb"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "fast"
+        ],
+        "ingredientsListFlat": [
+            "chicken breast",
+            "lettuce",
+            "cucumber",
+            "olive oil"
+        ],
+        "estimatedCost": 70,
+        "provenance": {
+            "source": "IFCT+manual",
+            "confidence": 0.94,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.909Z",
+        "updatedAt": "2025-12-12T11:51:44.909Z"
+    },
+    {
+        
+        "name": "Paneer Salad Bowl",
+        "dietType": "vegetarian",
+        "calories": 320,
+        "protein_g": 18,
+        "carbs_g": 14,
+        "fat_g": 14,
+        "mealWeight_g": 230,
+        "mealType": "lunch",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 12,
+        "tags": [
+            "high-protein",
+            "low-oil"
+        ],
+        "allergens": [
+            "dairy"
+        ],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "paneer",
+            "mixed salad vegetables",
+            "lemon"
+        ],
+        "estimatedCost": 50,
+        "provenance": {
+            "source": "IFCT+manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.909Z",
+        "updatedAt": "2025-12-12T11:51:44.909Z"
+    },
+    {
+        
+        "name": "Vegetable Raita + 1 Roti",
+        "dietType": "vegetarian",
+        "calories": 260,
+        "protein_g": 10,
+        "carbs_g": 32,
+        "fat_g": 7,
+        "mealWeight_g": 180,
+        "mealType": "lunch",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 8,
+        "tags": [
+            "light",
+            "budget"
+        ],
+        "allergens": [
+            "dairy"
+        ],
+        "suitableForGoals": [
+            "fast",
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "curd",
+            "grated cucumber",
+            "roti"
+        ],
+        "estimatedCost": 20,
+        "provenance": {
+            "source": "IFCT+manual",
+            "confidence": 0.88,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.909Z",
+        "updatedAt": "2025-12-12T11:51:44.909Z"
+    },
+    {
+        
+        "name": "Soya Chunks Curry + Roti",
+        "dietType": "vegetarian",
+        "calories": 370,
+        "protein_g": 26,
+        "carbs_g": 35,
+        "fat_g": 10,
+        "mealWeight_g": 190,
+        "mealType": "lunch",
+        "region": "north",
+        "difficultyLevel": "medium",
+        "cookingTimeMin": 25,
+        "tags": [
+            "high-protein"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "fast",
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "soya chunks",
+            "tomato",
+            "onion",
+            "roti"
+        ],
+        "estimatedCost": 40,
+        "provenance": {
+            "source": "IFCT+manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.909Z",
+        "updatedAt": "2025-12-12T11:51:44.909Z"
+    },
+    {
+        
+        "name": "Vegetable Soup + Toast",
+        "dietType": "vegetarian",
+        "calories": 220,
+        "protein_g": 6,
+        "carbs_g": 32,
+        "fat_g": 4,
+        "mealWeight_g": 280,
+        "mealType": "lunch",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 15,
+        "tags": [
+            "light",
+            "low-oil"
+        ],
+        "allergens": [
+            "gluten"
+        ],
+        "suitableForGoals": [
+            "fast"
+        ],
+        "ingredientsListFlat": [
+            "mixed vegetables",
+            "vegetable broth",
+            "whole wheat toast"
+        ],
+        "estimatedCost": 25,
+        "provenance": {
+            "source": "IFCT+manual",
+            "confidence": 0.86,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.909Z",
+        "updatedAt": "2025-12-12T11:51:44.909Z"
+    },
+    {
+        
+        "name": "Chickpea Salad",
+        "dietType": "vegetarian",
+        "calories": 330,
+        "protein_g": 14,
+        "carbs_g": 44,
+        "fat_g": 10,
+        "mealWeight_g": 200,
+        "mealType": "lunch",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 10,
+        "tags": [
+            "budget",
+            "high-protein"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "chickpeas",
+            "onion",
+            "tomato",
+            "cucumber"
+        ],
+        "estimatedCost": 28,
+        "provenance": {
+            "source": "IFCT+manual",
+            "confidence": 0.88,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.909Z",
+        "updatedAt": "2025-12-12T11:51:44.909Z"
+    },
+    {
+        
+        "name": "Vegetable Sandwich + Curd",
+        "dietType": "vegetarian",
+        "calories": 300,
+        "protein_g": 8,
+        "carbs_g": 40,
+        "fat_g": 10,
+        "mealWeight_g": 180,
+        "mealType": "lunch",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 8,
+        "tags": [
+            "kid-friendly"
+        ],
+        "allergens": [
+            "gluten",
+            "dairy"
+        ],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "bread",
+            "mixed vegetables",
+            "curd"
+        ],
+        "estimatedCost": 22,
+        "provenance": {
+            "source": "IFCT+manual",
+            "confidence": 0.85,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.909Z",
+        "updatedAt": "2025-12-12T11:51:44.909Z"
+    },
+    {
+        
+        "name": "Moong Dal + 1 Roti (Lite)",
+        "dietType": "vegetarian",
+        "calories": 300,
+        "protein_g": 14,
+        "carbs_g": 46,
+        "fat_g": 3,
+        "mealWeight_g": 180,
+        "mealType": "dinner",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 20,
+        "tags": [
+            "light",
+            "low-oil"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "fast",
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "moong dal",
+            "roti",
+            "spices"
+        ],
+        "estimatedCost": 24,
+        "provenance": {
+            "source": "IFCT+manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.909Z",
+        "updatedAt": "2025-12-12T11:51:44.909Z"
+    },
+    {
+        
+        "name": "Khichdi Lite",
+        "dietType": "vegetarian",
+        "calories": 330,
+        "protein_g": 12,
+        "carbs_g": 55,
+        "fat_g": 5,
+        "mealWeight_g": 260,
+        "mealType": "dinner",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 30,
+        "tags": [
+            "light",
+            "budget"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "fast"
+        ],
+        "ingredientsListFlat": [
+            "rice",
+            "moong dal",
+            "ghee (small)",
+            "vegetables"
+        ],
+        "estimatedCost": 20,
+        "provenance": {
+            "source": "IFCT+manual",
+            "confidence": 0.92,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.909Z",
+        "updatedAt": "2025-12-12T11:51:44.909Z"
+    },
+    {
+        
+        "name": "Paneer Salad Bowl (Dinner)",
+        "dietType": "vegetarian",
+        "calories": 300,
+        "protein_g": 17,
+        "carbs_g": 10,
+        "fat_g": 14,
+        "mealWeight_g": 230,
+        "mealType": "dinner",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 12,
+        "tags": [
+            "high-protein",
+            "low-oil"
+        ],
+        "allergens": [
+            "dairy"
+        ],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "paneer",
+            "lettuce",
+            "tomato",
+            "olive oil"
+        ],
+        "estimatedCost": 50,
+        "provenance": {
+            "source": "IFCT+manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.909Z",
+        "updatedAt": "2025-12-12T11:51:44.909Z"
+    },
+    {
+        "name": "Grilled Chicken Salad (Dinner)",
+        "dietType": "nonveg",
+        "calories": 320,
+        "protein_g": 36,
+        "carbs_g": 10,
+        "fat_g": 11,
+        "mealWeight_g": 270,
+        "mealType": "dinner",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 18,
+        "tags": [
+            "high-protein",
+            "low-oil"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "fast"
+        ],
+        "ingredientsListFlat": [
+            "chicken breast",
+            "mixed greens",
+            "olive oil"
+        ],
+        "estimatedCost": 75,
+        "provenance": {
+            "source": "IFCT+manual",
+            "confidence": 0.94,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.909Z",
+        "updatedAt": "2025-12-12T11:51:44.909Z"
+    },
+    {
+      
+        "name": "Vegetable Soup (Dinner)",
+        "dietType": "vegetarian",
+        "calories": 140,
+        "protein_g": 4,
+        "carbs_g": 22,
+        "fat_g": 3,
+        "mealWeight_g": 300,
+        "mealType": "dinner",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 15,
+        "tags": [
+            "light",
+            "low-oil"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "fast",
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "mixed vegetables",
+            "vegetable broth",
+            "salt"
+        ],
+        "estimatedCost": 18,
+        "provenance": {
+            "source": "IFCT+manual",
+            "confidence": 0.86,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.909Z",
+        "updatedAt": "2025-12-12T11:51:44.909Z"
+    },
+    {
+   
+        "name": "Idli + Sambar (Lite North Style)",
+        "dietType": "vegetarian",
+        "calories": 260,
+        "protein_g": 8,
+        "carbs_g": 44,
+        "fat_g": 3,
+        "mealWeight_g": 200,
+        "mealType": "dinner",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 25,
+        "tags": [
+            "light"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "fast"
+        ],
+        "ingredientsListFlat": [
+            "idli",
+            "sambar",
+            "lentils",
+            "vegetables"
+        ],
+        "estimatedCost": 22,
+        "provenance": {
+            "source": "IFCT+manual",
+            "confidence": 0.88,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.909Z",
+        "updatedAt": "2025-12-12T11:51:44.909Z"
+    },
+    {
+      
+        "name": "Upma Lite (Dinner)",
+        "dietType": "vegetarian",
+        "calories": 250,
+        "protein_g": 6,
+        "carbs_g": 40,
+        "fat_g": 6,
+        "mealWeight_g": 170,
+        "mealType": "dinner",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 15,
+        "tags": [
+            "light",
+            "low-oil"
+        ],
+        "allergens": [
+            "gluten"
+        ],
+        "suitableForGoals": [
+            "fast"
+        ],
+        "ingredientsListFlat": [
+            "rava",
+            "vegetables",
+            "mustard seeds"
+        ],
+        "estimatedCost": 20,
+        "provenance": {
+            "source": "IFCT+manual",
+            "confidence": 0.86,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.909Z",
+        "updatedAt": "2025-12-12T11:51:44.909Z"
+    },
+    {
+     
+        "name": "Paneer Tikka (Lite)",
+        "dietType": "vegetarian",
+        "calories": 300,
+        "protein_g": 20,
+        "carbs_g": 5,
+        "fat_g": 16,
+        "mealWeight_g": 150,
+        "mealType": "dinner",
+        "region": "north",
+        "difficultyLevel": "medium",
+        "cookingTimeMin": 25,
+        "tags": [
+            "high-protein"
+        ],
+        "allergens": [
+            "dairy"
+        ],
+        "suitableForGoals": [
+            "fast",
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "paneer",
+            "yogurt",
+            "spices"
+        ],
+        "estimatedCost": 55,
+        "provenance": {
+            "source": "IFCT+manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.909Z",
+        "updatedAt": "2025-12-12T11:51:44.909Z"
+    },
+    {
+   
+        "name": "Vegetable Salad (Dinner)",
+        "dietType": "vegetarian",
+        "calories": 120,
+        "protein_g": 3,
+        "carbs_g": 22,
+        "fat_g": 2,
+        "mealWeight_g": 200,
+        "mealType": "dinner",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 8,
+        "tags": [
+            "light",
+            "low-oil"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "fast"
+        ],
+        "ingredientsListFlat": [
+            "lettuce",
+            "cucumber",
+            "carrot",
+            "lemon"
+        ],
+        "estimatedCost": 18,
+        "provenance": {
+            "source": "IFCT+manual",
+            "confidence": 0.85,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.909Z",
+        "updatedAt": "2025-12-12T11:51:44.909Z"
+    },
+    {
+        "name": "Dalia Khichdi",
+        "dietType": "vegetarian",
+        "calories": 340,
+        "protein_g": 10,
+        "carbs_g": 60,
+        "fat_g": 4,
+        "mealWeight_g": 220,
+        "mealType": "dinner",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 25,
+        "tags": [
+            "high-fiber"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "broken wheat",
+            "vegetables",
+            "spices"
+        ],
+        "estimatedCost": 22,
+        "provenance": {
+            "source": "IFCT+manual",
+            "confidence": 0.87,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.909Z",
+        "updatedAt": "2025-12-12T11:51:44.909Z"
+    },
+    {
+     
+        "name": "Egg Bhurji Lite",
+        "dietType": "egg",
+        "calories": 290,
+        "protein_g": 20,
+        "carbs_g": 8,
+        "fat_g": 16,
+        "mealWeight_g": 180,
+        "mealType": "dinner",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 10,
+        "tags": [
+            "high-protein",
+            "low-oil"
+        ],
+        "allergens": [
+            "egg"
+        ],
+        "suitableForGoals": [
+            "fast"
+        ],
+        "ingredientsListFlat": [
+            "eggs",
+            "onion",
+            "tomato",
+            "spices"
+        ],
+        "estimatedCost": 30,
+        "provenance": {
+            "source": "IFCT+manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.909Z",
+        "updatedAt": "2025-12-12T11:51:44.909Z"
+    },
+    {
+       
+        "name": "Roti + Sabzi Lite",
+        "dietType": "vegetarian",
+        "calories": 260,
+        "protein_g": 6,
+        "carbs_g": 40,
+        "fat_g": 6,
+        "mealWeight_g": 170,
+        "mealType": "dinner",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 20,
+        "tags": [
+            "budget",
+            "light"
+        ],
+        "allergens": [
+            "gluten"
+        ],
+        "suitableForGoals": [
+            "fast"
+        ],
+        "ingredientsListFlat": [
+            "roti",
+            "mixed vegetable sabzi",
+            "spices"
+        ],
+        "estimatedCost": 18,
+        "provenance": {
+            "source": "IFCT+manual",
+            "confidence": 0.86,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.909Z",
+        "updatedAt": "2025-12-12T11:51:44.909Z"
+    },
+    {
+   
+        "name": "Curd Bowl + Salad",
+        "dietType": "vegetarian",
+        "calories": 230,
+        "protein_g": 8,
+        "carbs_g": 20,
+        "fat_g": 8,
+        "mealWeight_g": 250,
+        "mealType": "dinner",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 8,
+        "tags": [
+            "light"
+        ],
+        "allergens": [
+            "dairy"
+        ],
+        "suitableForGoals": [
+            "fast",
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "curd",
+            "mixed salad vegetables"
+        ],
+        "estimatedCost": 20,
+        "provenance": {
+            "source": "IFCT+manual",
+            "confidence": 0.88,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.909Z",
+        "updatedAt": "2025-12-12T11:51:44.909Z"
+    },
+    {
+       
+        "name": "Lentil Soup (Lite)",
+        "dietType": "vegetarian",
+        "calories": 200,
+        "protein_g": 12,
+        "carbs_g": 28,
+        "fat_g": 3,
+        "mealWeight_g": 250,
+        "mealType": "dinner",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 20,
+        "tags": [
+            "light",
+            "high-protein"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "fast"
+        ],
+        "ingredientsListFlat": [
+            "lentils",
+            "carrot",
+            "celery",
+            "spices"
+        ],
+        "estimatedCost": 18,
+        "provenance": {
+            "source": "IFCT+manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.909Z",
+        "updatedAt": "2025-12-12T11:51:44.909Z"
+    },
+    {
+      
+        "name": "Chicken Soup (Light)",
+        "dietType": "nonveg",
+        "calories": 210,
+        "protein_g": 20,
+        "carbs_g": 5,
+        "fat_g": 6,
+        "mealWeight_g": 260,
+        "mealType": "dinner",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 25,
+        "tags": [
+            "high-protein",
+            "light"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "fast"
+        ],
+        "ingredientsListFlat": [
+            "chicken",
+            "vegetable broth",
+            "carrot",
+            "celery"
+        ],
+        "estimatedCost": 50,
+        "provenance": {
+            "source": "IFCT+manual",
+            "confidence": 0.92,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.909Z",
+        "updatedAt": "2025-12-12T11:51:44.909Z"
+    },
+    {
+     
+        "name": "Idli + Sambar Lite",
+        "dietType": "vegetarian",
+        "calories": 260,
+        "protein_g": 8,
+        "carbs_g": 44,
+        "fat_g": 4,
+        "mealWeight_g": 200,
+        "mealType": "breakfast",
+        "region": "south",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 25,
+        "tags": [
+            "light",
+            "low-oil"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "fast"
+        ],
+        "ingredientsListFlat": [
+            "idli",
+            "sambar",
+            "lentils"
+        ],
+        "estimatedCost": 22,
+        "provenance": {
+            "source": "INDB+manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.909Z",
+        "updatedAt": "2025-12-12T11:51:44.909Z"
+    },
+    {
+       
+        "name": "Plain Dosa + Chutney",
+        "dietType": "vegetarian",
+        "calories": 290,
+        "protein_g": 6,
+        "carbs_g": 38,
+        "fat_g": 9,
+        "mealWeight_g": 160,
+        "mealType": "breakfast",
+        "region": "south",
+        "difficultyLevel": "medium",
+        "cookingTimeMin": 20,
+        "tags": [
+            "low-oil"
+        ],
+        "allergens": [
+            "coconut"
+        ],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "dosa batter",
+            "coconut chutney"
+        ],
+        "estimatedCost": 24,
+        "provenance": {
+            "source": "INDB+manual",
+            "confidence": 0.88,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.909Z",
+        "updatedAt": "2025-12-12T11:51:44.909Z"
+    },
+    {
+       
+        "name": "Rava Upma Lite (South)",
+        "dietType": "vegetarian",
+        "calories": 300,
+        "protein_g": 7,
+        "carbs_g": 47,
+        "fat_g": 7,
+        "mealWeight_g": 180,
+        "mealType": "breakfast",
+        "region": "south",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 12,
+        "tags": [
+            "light"
+        ],
+        "allergens": [
+            "gluten"
+        ],
+        "suitableForGoals": [
+            "fast",
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "rava",
+            "vegetables",
+            "mustard seeds"
+        ],
+        "estimatedCost": 20,
+        "provenance": {
+            "source": "INDB+manual",
+            "confidence": 0.87,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.909Z",
+        "updatedAt": "2025-12-12T11:51:44.909Z"
+    },
+    {
+        
+        "name": "Pongal Lite",
+        "dietType": "vegetarian",
+        "calories": 310,
+        "protein_g": 8,
+        "carbs_g": 45,
+        "fat_g": 9,
+        "mealWeight_g": 200,
+        "mealType": "breakfast",
+        "region": "south",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 25,
+        "tags": [
+            "light",
+            "low-oil"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "rice",
+            "moong dal",
+            "pepper",
+            "cumin"
+        ],
+        "estimatedCost": 22,
+        "provenance": {
+            "source": "INDB+manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:51:44.909Z",
+        "updatedAt": "2025-12-12T11:51:44.909Z"
+    },
+    {
+       
+        "name": "Chicken Tikka Bowl (Quinoa/Wheat)",
+        "dietType": "nonveg",
+        "calories": 420,
+        "protein_g": 40,
+        "carbs_g": 36,
+        "fat_g": 12,
+        "mealWeight_g": 320,
+        "mealType": "lunch",
+        "region": "north",
+        "difficultyLevel": "medium",
+        "cookingTimeMin": 25,
+        "tags": [
+            "high-protein",
+            "low-oil"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "fast",
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "chicken tikka",
+            "quinoa or wheat",
+            "grilled vegetables"
+        ],
+        "estimatedCost": 100,
+        "provenance": {
+            "source": "manual+nutritiondb",
+            "confidence": 0.9,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:46:35.972Z",
+        "updatedAt": "2025-12-12T11:46:35.972Z"
+    },
+    {
+        "name": "Egg Curry (Light) + 1 Roti",
+        "dietType": "nonveg",
+        "calories": 350,
+        "protein_g": 20,
+        "carbs_g": 28,
+        "fat_g": 14,
+        "mealWeight_g": 220,
+        "mealType": "lunch",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 20,
+        "tags": [
+            "high-protein"
+        ],
+        "allergens": [
+            "egg"
+        ],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "eggs",
+            "tomato",
+            "spices",
+            "roti"
+        ],
+        "estimatedCost": 40,
+        "provenance": {
+            "source": "manual+INDB",
+            "confidence": 0.88,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:46:35.972Z",
+        "updatedAt": "2025-12-12T11:46:35.972Z"
+    },
+    {
+        
+        "name": "Mutton Keema Curry (Lean) + 1 Roti",
+        "dietType": "nonveg",
+        "calories": 430,
+        "protein_g": 36,
+        "carbs_g": 28,
+        "fat_g": 18,
+        "mealWeight_g": 240,
+        "mealType": "lunch",
+        "region": "north",
+        "difficultyLevel": "hard",
+        "cookingTimeMin": 45,
+        "tags": [
+            "high-protein"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "lean mutton mince",
+            "onion",
+            "tomato",
+            "spices",
+            "roti"
+        ],
+        "estimatedCost": 130,
+        "provenance": {
+            "source": "regional+manual",
+            "confidence": 0.85,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:46:35.972Z",
+        "updatedAt": "2025-12-12T11:46:35.972Z"
+    },
+    {
+      
+        "name": "Grilled Prawn Salad (Lite)",
+        "dietType": "fish",
+        "calories": 280,
+        "protein_g": 30,
+        "carbs_g": 8,
+        "fat_g": 10,
+        "mealWeight_g": 200,
+        "mealType": "dinner",
+        "region": "south",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 12,
+        "tags": [
+            "high-protein",
+            "low-oil"
+        ],
+        "allergens": [
+            "shellfish"
+        ],
+        "suitableForGoals": [
+            "fast"
+        ],
+        "ingredientsListFlat": [
+            "prawns",
+            "lettuce",
+            "cucumber",
+            "olive oil"
+        ],
+        "estimatedCost": 120,
+        "provenance": {
+            "source": "manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:46:35.972Z",
+        "updatedAt": "2025-12-12T11:46:35.972Z"
+    },
+    {
+       
+        "name": "Fish Tawa Fry + Salad",
+        "dietType": "fish",
+        "calories": 330,
+        "protein_g": 34,
+        "carbs_g": 8,
+        "fat_g": 14,
+        "mealWeight_g": 220,
+        "mealType": "dinner",
+        "region": "south",
+        "difficultyLevel": "medium",
+        "cookingTimeMin": 20,
+        "tags": [
+            "high-protein"
+        ],
+        "allergens": [
+            "fish"
+        ],
+        "suitableForGoals": [
+            "fast"
+        ],
+        "ingredientsListFlat": [
+            "local fish",
+            "turmeric",
+            "pepper",
+            "salad greens"
+        ],
+        "estimatedCost": 100,
+        "provenance": {
+            "source": "regional+manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:46:35.972Z",
+        "updatedAt": "2025-12-12T11:46:35.972Z"
+    },
+    {
+       
+        "name": "Chicken Chettinad (Light) + 1/2 Cup Rice",
+        "dietType": "nonveg",
+        "calories": 360,
+        "protein_g": 34,
+        "carbs_g": 28,
+        "fat_g": 12,
+        "mealWeight_g": 260,
+        "mealType": "dinner",
+        "region": "south",
+        "difficultyLevel": "hard",
+        "cookingTimeMin": 40,
+        "tags": [
+            "nonveg",
+            "high-protein"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "chicken",
+            "chettinad masala",
+            "coconut (small)",
+            "rice"
+        ],
+        "estimatedCost": 95,
+        "provenance": {
+            "source": "cookbook+manual",
+            "confidence": 0.88,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:46:35.972Z",
+        "updatedAt": "2025-12-12T11:46:35.972Z"
+    },
+    {
+      
+        "name": "Tuna Salad (Canned Tuna) + Lettuce",
+        "dietType": "fish",
+        "calories": 260,
+        "protein_g": 34,
+        "carbs_g": 6,
+        "fat_g": 10,
+        "mealWeight_g": 180,
+        "mealType": "dinner",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 8,
+        "tags": [
+            "high-protein",
+            "low-carb",
+            "low-oil"
+        ],
+        "allergens": [
+            "fish"
+        ],
+        "suitableForGoals": [
+            "fast",
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "canned tuna in water",
+            "lettuce",
+            "lemon",
+            "olive oil"
+        ],
+        "estimatedCost": 70,
+        "provenance": {
+            "source": "FDC+manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:46:35.972Z",
+        "updatedAt": "2025-12-12T11:46:35.972Z"
+    },
+    {
+     
+        "name": "Prawn & Vegetable Stir-Fry (Low Oil)",
+        "dietType": "fish",
+        "calories": 320,
+        "protein_g": 30,
+        "carbs_g": 20,
+        "fat_g": 10,
+        "mealWeight_g": 260,
+        "mealType": "dinner",
+        "region": "south",
+        "difficultyLevel": "medium",
+        "cookingTimeMin": 18,
+        "tags": [
+            "high-protein",
+            "low-oil"
+        ],
+        "allergens": [
+            "shellfish"
+        ],
+        "suitableForGoals": [
+            "fast"
+        ],
+        "ingredientsListFlat": [
+            "prawns",
+            "broccoli",
+            "bell pepper",
+            "soy (small)"
+        ],
+        "estimatedCost": 110,
+        "provenance": {
+            "source": "manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:46:35.972Z",
+        "updatedAt": "2025-12-12T11:46:35.972Z"
+    },
+    {
+      
+        "name": "Keema Matar (Chicken) + 1 Roti",
+        "dietType": "nonveg",
+        "calories": 400,
+        "protein_g": 32,
+        "carbs_g": 36,
+        "fat_g": 14,
+        "mealWeight_g": 240,
+        "mealType": "dinner",
+        "region": "north",
+        "difficultyLevel": "medium",
+        "cookingTimeMin": 30,
+        "tags": [
+            "high-protein"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "minced chicken",
+            "green peas",
+            "onion",
+            "spices",
+            "roti"
+        ],
+        "estimatedCost": 75,
+        "provenance": {
+            "source": "manual+INDB",
+            "confidence": 0.88,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:46:35.972Z",
+        "updatedAt": "2025-12-12T11:46:35.972Z"
+    },
+    {
+     
+        "name": "Mackerel (Bangda) Curry Lite + Rice Small",
+        "dietType": "fish",
+        "calories": 390,
+        "protein_g": 34,
+        "carbs_g": 38,
+        "fat_g": 12,
+        "mealWeight_g": 280,
+        "mealType": "dinner",
+        "region": "south",
+        "difficultyLevel": "medium",
+        "cookingTimeMin": 30,
+        "tags": [
+            "omega-rich",
+            "nonveg"
+        ],
+        "allergens": [
+            "fish"
+        ],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "mackerel",
+            "curry spices",
+            "rice",
+            "coconut (small)"
+        ],
+        "estimatedCost": 85,
+        "provenance": {
+            "source": "regional+manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:46:35.972Z",
+        "updatedAt": "2025-12-12T11:46:35.972Z"
+    },
+    {
+        "name": "Butter Garlic Prawn (Light) + Salad",
+        "dietType": "fish",
+        "calories": 340,
+        "protein_g": 32,
+        "carbs_g": 6,
+        "fat_g": 18,
+        "mealWeight_g": 220,
+        "mealType": "dinner",
+        "region": "north",
+        "difficultyLevel": "medium",
+        "cookingTimeMin": 20,
+        "tags": [
+            "high-protein"
+        ],
+        "allergens": [
+            "shellfish",
+            "dairy"
+        ],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "prawns",
+            "garlic",
+            "butter (small)",
+            "salad greens"
+        ],
+        "estimatedCost": 130,
+        "provenance": {
+            "source": "restaurant+manual",
+            "confidence": 0.86,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:46:35.972Z",
+        "updatedAt": "2025-12-12T11:46:35.972Z"
+    },
+    {
+      
+        "name": "Egg White Omelette + Veg",
+        "dietType": "nonveg",
+        "calories": 210,
+        "protein_g": 24,
+        "carbs_g": 6,
+        "fat_g": 8,
+        "mealWeight_g": 140,
+        "mealType": "breakfast",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 8,
+        "tags": [
+            "high-protein",
+            "low-oil"
+        ],
+        "allergens": [
+            "egg"
+        ],
+        "suitableForGoals": [
+            "fast",
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "egg white",
+            "spinach",
+            "tomato",
+            "pepper"
+        ],
+        "estimatedCost": 35,
+        "provenance": {
+            "source": "manual+FDC",
+            "confidence": 0.92,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:46:35.971Z",
+        "updatedAt": "2025-12-12T11:46:35.971Z"
+    },
+    {
+       
+        "name": "Masala Egg Bhurji (Non-veg style)",
+        "dietType": "nonveg",
+        "calories": 260,
+        "protein_g": 20,
+        "carbs_g": 8,
+        "fat_g": 14,
+        "mealWeight_g": 160,
+        "mealType": "breakfast",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 10,
+        "tags": [
+            "high-protein",
+            "low-carb"
+        ],
+        "allergens": [
+            "egg"
+        ],
+        "suitableForGoals": [
+            "fast"
+        ],
+        "ingredientsListFlat": [
+            "eggs",
+            "onion",
+            "tomato",
+            "green chili"
+        ],
+        "estimatedCost": 28,
+        "provenance": {
+            "source": "manual+INDB",
+            "confidence": 0.9,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:46:35.971Z",
+        "updatedAt": "2025-12-12T11:46:35.971Z"
+    },
+    {
+       
+        "name": "Chicken Keema Wrap (Whole Wheat)",
+        "dietType": "nonveg",
+        "calories": 360,
+        "protein_g": 30,
+        "carbs_g": 28,
+        "fat_g": 12,
+        "mealWeight_g": 200,
+        "mealType": "breakfast",
+        "region": "north",
+        "difficultyLevel": "medium",
+        "cookingTimeMin": 20,
+        "tags": [
+            "high-protein",
+            "budget"
+        ],
+        "allergens": [
+            "gluten"
+        ],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "minced chicken",
+            "whole wheat wrap",
+            "onion",
+            "spices"
+        ],
+        "estimatedCost": 60,
+        "provenance": {
+            "source": "manual",
+            "confidence": 0.88,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:46:35.971Z",
+        "updatedAt": "2025-12-12T11:46:35.971Z"
+    },
+    {
+       
+        "name": "Keema Pav (Lite)",
+        "dietType": "nonveg",
+        "calories": 340,
+        "protein_g": 26,
+        "carbs_g": 30,
+        "fat_g": 12,
+        "mealWeight_g": 180,
+        "mealType": "breakfast",
+        "region": "south",
+        "difficultyLevel": "medium",
+        "cookingTimeMin": 18,
+        "tags": [
+            "high-protein"
+        ],
+        "allergens": [
+            "gluten"
+        ],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "minced mutton or chicken",
+            "pav",
+            "onion",
+            "tomato"
+        ],
+        "estimatedCost": 70,
+        "provenance": {
+            "source": "manual",
+            "confidence": 0.86,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:46:35.971Z",
+        "updatedAt": "2025-12-12T11:46:35.971Z"
+    },
+    {
+    
+        "name": "Grilled Fish & Mango Salsa",
+        "dietType": "fish",
+        "calories": 320,
+        "protein_g": 32,
+        "carbs_g": 12,
+        "fat_g": 12,
+        "mealWeight_g": 220,
+        "mealType": "lunch",
+        "region": "south",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 20,
+        "tags": [
+            "high-protein",
+            "low-oil",
+            "omega-rich"
+        ],
+        "allergens": [
+            "fish"
+        ],
+        "suitableForGoals": [
+            "fast",
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "fish fillet",
+            "mango",
+            "onion",
+            "lime",
+            "lettuce"
+        ],
+        "estimatedCost": 120,
+        "provenance": {
+            "source": "manual+localrecipies",
+            "confidence": 0.9,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:46:35.971Z",
+        "updatedAt": "2025-12-12T11:46:35.971Z"
+    },
+    {
+       
+        "name": "Kerala Fish Curry (Light coconut)",
+        "dietType": "fish",
+        "calories": 380,
+        "protein_g": 30,
+        "carbs_g": 12,
+        "fat_g": 18,
+        "mealWeight_g": 240,
+        "mealType": "lunch",
+        "region": "south",
+        "difficultyLevel": "medium",
+        "cookingTimeMin": 30,
+        "tags": [
+            "nonveg",
+            "omega-rich"
+        ],
+        "allergens": [
+            "fish",
+            "coconut"
+        ],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "fish",
+            "coconut milk (small)",
+            "tamarind",
+            "spices"
+        ],
+        "estimatedCost": 110,
+        "provenance": {
+            "source": "regional+manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:46:35.971Z",
+        "updatedAt": "2025-12-12T11:46:35.971Z"
+    },
+    {
+      
+        "name": "Grilled Pomfret + Lemon (Lite)",
+        "dietType": "fish",
+        "calories": 300,
+        "protein_g": 34,
+        "carbs_g": 4,
+        "fat_g": 14,
+        "mealWeight_g": 200,
+        "mealType": "lunch",
+        "region": "north",
+        "difficultyLevel": "easy",
+        "cookingTimeMin": 18,
+        "tags": [
+            "high-protein",
+            "low-carb",
+            "low-oil"
+        ],
+        "allergens": [
+            "fish"
+        ],
+        "suitableForGoals": [
+            "fast"
+        ],
+        "ingredientsListFlat": [
+            "pomfret",
+            "lemon",
+            "pepper",
+            "garlic"
+        ],
+        "estimatedCost": 140,
+        "provenance": {
+            "source": "market+manual",
+            "confidence": 0.92,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:46:35.971Z",
+        "updatedAt": "2025-12-12T11:46:35.971Z"
+    },
+    {
+   
+        "name": "Tandoori Chicken (Skinless) + Salad",
+        "dietType": "nonveg",
+        "calories": 380,
+        "protein_g": 46,
+        "carbs_g": 6,
+        "fat_g": 14,
+        "mealWeight_g": 260,
+        "mealType": "lunch",
+        "region": "north",
+        "difficultyLevel": "medium",
+        "cookingTimeMin": 35,
+        "tags": [
+            "high-protein",
+            "low-oil"
+        ],
+        "allergens": [],
+        "suitableForGoals": [
+            "fast"
+        ],
+        "ingredientsListFlat": [
+            "chicken breast",
+            "yogurt",
+            "tandoori masala",
+            "salad greens"
+        ],
+        "estimatedCost": 95,
+        "provenance": {
+            "source": "restaurant+manual",
+            "confidence": 0.9,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:46:35.971Z",
+        "updatedAt": "2025-12-12T11:46:35.971Z"
+    },
+    {
+        "name": "Prawn Curry (Keralan, light) + Rice Small",
+        "dietType": "fish",
+        "calories": 420,
+        "protein_g": 34,
+        "carbs_g": 42,
+        "fat_g": 12,
+        "mealWeight_g": 300,
+        "mealType": "lunch",
+        "region": "south",
+        "difficultyLevel": "hard",
+        "cookingTimeMin": 35,
+        "tags": [
+            "nonveg",
+            "omega-rich"
+        ],
+        "allergens": [
+            "shellfish"
+        ],
+        "suitableForGoals": [
+            "moderate"
+        ],
+        "ingredientsListFlat": [
+            "prawns",
+            "tomato",
+            "coconut (small)",
+            "rice"
+        ],
+        "estimatedCost": 150,
+        "provenance": {
+            "source": "cookbook+manual",
+            "confidence": 0.88,
+            "createdAt": "2025-12-12T00:00:00.000Z"
+        },
+        "notes": "",
+        "__v": 0,
+        "createdAt": "2025-12-12T11:46:35.971Z",
+        "updatedAt": "2025-12-12T11:46:35.971Z"
+    }
+]
